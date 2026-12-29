@@ -9,7 +9,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/givenglorious/obsessive/releases/tag/v1.0.0"><img src="https://img.shields.io/badge/release-v1.0.0-7c3aed?style=flat-square" alt="Release v1.0.0"></a>
+  <a href="https://github.com/givenglorious/obsessive/releases/tag/v1.0.1"><img src="https://img.shields.io/badge/release-v1.0.1-7c3aed?style=flat-square" alt="Release v1.0.1"></a>
   <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-18181b?style=flat-square" alt="MIT License"></a>
   <a href="https://agentskills.io"><img src="https://img.shields.io/badge/format-Agent%20Skills%20(SKILL.md)-4c1d95?style=flat-square" alt="Agent Skills Format"></a>
 </p>
@@ -19,12 +19,11 @@
 
 ## What is Obsessive?
 
-**Obsessive** is a thinking, research, and innovation agent skill — *not* a
-generic brainstorming machine that dumps twenty random ideas. It works as a
-disciplined thinking partner: asking one sharp question at a time, questioning
-hidden assumptions, separating `[Fact]` from `[Speculation]`, and inspecting
-your past projects (read-only) to uncover reusable capabilities and
-cross-project innovations.
+**Obsessive** is a sharp, zero-fluff thinking and innovation agent skill —
+*not* a generic brainstorming machine that dumps twenty random ideas. It locks
+an anchor in 1–2 fast turns (or reads your repos directly, read-only), cuts
+through weak assumptions, separates `[Fact]` from `[Speculation]`, and forges
+2–3 non-obvious visionary ideas you can actually test.
 
 ## Workflow
 
@@ -33,7 +32,7 @@ cross-project innovations.
 ## Three Pillars
 
 1. **World Intelligence** — behavior shifts, weak signals, emerging technology, and real unmet needs.
-2. **Thinking Intelligence** — 11 on-demand frameworks in [`frameworks/`](frameworks/), loaded only when relevant.
+2. **Thinking Intelligence** — 12 on-demand frameworks in [`frameworks/`](frameworks/), led by **Visionary Idea Forge** (St. John, Altman, Musk, and creative-systems moves).
 3. **Project Intelligence** — read-only repo inspection, project knowledge map, project evolution, and honest cross-project combinations in [`capabilities/`](capabilities/).
 
 ## Modes
@@ -42,7 +41,7 @@ Modes can be switched or combined at any point in a session.
 
 | Mode | Best for | Output |
 |---|---|---|
-| **Quick Discovery** | 3–6 turns to surface promising directions | 2–3 directions |
+| **Quick Discovery** | 2–3 crisp turns to lock anchor & forge ideas | 2–3 Idea Cards |
 | **Deep Exploration** | Root causes, existing solutions, gaps, evidence | Visionary Opportunity Report |
 | **Future Vision** | 5, 10, or 20-year evidence-based foresight | Multiple plausible scenarios |
 | **Project Intelligence** | Reusing, evolving, or combining your past projects | Knowledge Map / Proposal |
@@ -75,7 +74,7 @@ git clone https://github.com/givenglorious/obsessive ~/.claude/skills/obsessive
 ```text
 assets/banner.png  banner image
 SKILL.md           operational instructions (always loaded on activation)
-frameworks/        11 thinking frameworks (loaded on demand)
+frameworks/        12 thinking frameworks (incl. Visionary Idea Forge)
 capabilities/      5 read-only Project Intelligence procedures
 templates/         session notes + 4 reports (incl. Idea Concept Report)
 examples/          4 full reference sessions

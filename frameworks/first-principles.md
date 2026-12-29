@@ -15,8 +15,9 @@ copying how it is done today.
 2. List current assumptions about how the goal is reached.
 3. For each assumption ask: is this a law of nature, a human need, or a habit?
 4. Keep only the fundamentals. Note their real cost or limit.
-5. Rebuild: what is the simplest way to reach the outcome using only the fundamentals?
-6. Compare with today's approach. The gap is a possible opportunity.
+5. Delete any step, middleman, or part not required by the fundamentals (*"the best part is no part"*).
+6. Rebuild: what is the simplest way to reach the outcome using only the fundamentals?
+7. Compare with today's approach and check **Utility Delta × Reach** (see [visionary-idea-forge](visionary-idea-forge.md)). The gap is a possible opportunity.
 
 ## Example
 Goal: students understand a concept. Assumption: understanding is measured by a
