@@ -25,7 +25,9 @@ clones, strip to fundamentals, mutate constraints, and stress-test utility.
 
 ### 2. Run the Anti-Clone & Wave Filter
 *Source: Sam Altman — "How to Come Up with a Great Startup Idea" (CS183B)*
-- **Kill trend clones:** reject "X for Y" copies of hot trends; clone #10,000 fails.
+- **Kill trend clones (existing competitors ≠ auto-kill):** reject "X for Y"
+  me-too copies of hot trends; clone #10,000 fails. Competitors actually prove
+  real demand — what fails is entering without a 10× better wedge.
 - **Hunt "toys" & waves:** ask *what looks like a weak "toy" today, and what
   technological or behavioral wave makes it unstoppable in 3–10 years?*
   Mainstream observers underestimate exponentials.
@@ -56,6 +58,25 @@ clones, strip to fundamentals, mutate constraints, and stress-test utility.
 - **Analyze *why* it works:** stop hoarding references; turn each observation
   into a testable hypothesis immediately.
 
+### 4.5. Prior-Art Check & Beat-Incumbents Protocol
+- **Quick prior-art check first:** when web search is available, check whether
+  the concept or name already exists *before* presenting Idea Cards (never pitch
+  an already-taken name blindly). No web tool? Mark
+  `[Assumption — prior art belum dicek]`.
+- **Never auto-pivot when competitors exist.** Even giant incumbents prove the
+  problem is real; they rarely kill a sharp wedge.
+- **Run the 3-step Out-Execute Audit BEFORE ever suggesting a pivot:**
+  1. **What incumbents actually do** (`[Fact]`, 2–3 tight bullets — no panic).
+  2. **Where they break or stay blind** (2–3 structural weaknesses: enterprise
+     bloat, cloud lock-in, noisy false positives, slow setup, generic global UX
+     vs local/niche workflow, or misaligned incentives).
+  3. **2 Superior Wedges (how THIS idea beats them):** concrete differentiators
+     that delete complexity (Musk) or own an underserved slice (Altman), each
+     with a clear **Utility Delta** over incumbents + 1 blunt risk.
+- **Honest call, user decides:** offer attacking **Wedge #1 / #2** FIRST, and
+  offer **pivot** only as the final option. Recommend `Stop` only if no credible
+  wedge survives scrutiny.
+
 ### 5. Emit Compact Idea Cards (max 2–3)
 ```markdown
 ### <Sharp Concept Name>
@@ -82,6 +103,8 @@ Anchor: *"Students pass exams by memorizing formulas, not understanding."*
 - Praising an idea without naming what it deletes or one blunt risk.
 - Treating a "cool toy" without a real Utility Delta × Reach as visionary.
 - Keeping surface aesthetics ("skin") instead of underlying mechanisms ("skeleton").
+- Panicking and recommending Stop/Pivot the moment competitors exist, instead of
+  exposing incumbent weaknesses and forging a superior wedge.
 
 ## Sources
 - Richard St. John, *4 simple ways to have a great idea* — https://youtu.be/mtn31hh6kU4
