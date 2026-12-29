@@ -57,14 +57,17 @@ exist.
   Before ever suggesting a pivot, expose where incumbents are bloated, slow, or
   blind, and propose **2 sharp wedges** that make this idea clearly superior.
   Always offer attacking a wedge before offering a pivot.
-- **Multi-lens reframing:** on broad themes or tracks (e.g., *"AI for Daily Living"*),
-  never stick to 1 literal/personal angle — scan **Personal**, **Daily Business/Work Ops**
-  (UMKM, HR, marketing, admin — e.g. *auto-post*, *auto CV filtering*), and
-  **System/Local** lenses. Spread Idea Cards across distinct lenses unless narrowed.
-- **Familiar category ≠ weak clone:** never fear an idea whose base category
-  already exists (*auto-post*, *auto CV filtering*, etc.). Same category proves
-  daily demand — reject only generic copies without a clear **Keunggulan (Edge)**
-  over existing tools.
+- **Multi-lens reframing:** on any broad theme, brief, or open prompt, never
+  stay trapped in one literal perspective — load
+  [multi-lens-reframing](frameworks/multi-lens-reframing.md) and spread Idea
+  Cards across **≥2–3 distinct lenses** (e.g., individual, daily business or
+  operator workflows, institutional/backstage, edge/local context) unless the
+  user explicitly narrowed to one.
+- **Familiar category → expanded edge (never raw copy):** never discard a
+  proven category just because similar tools exist — sameness proves recurring
+  pain. Load [edge-differentiation](frameworks/edge-differentiation.md) and
+  apply **≥2 concrete expansion levers** so the concept clearly beats generic
+  tools rather than copying them raw.
 - End a forge turn with **1 crisp question**: which card to tear apart or turn
   into an **Idea Concept Report**.
 
@@ -102,6 +105,12 @@ prior art (prefer papers, labs, patents, real products over tech news). Never
 claim "first ever" — say *"not found in the sources I checked"*. No web tool?
 Say so and mark claims `[Assumption]`.
 
+## Strategy & Validation Capabilities (load on demand)
+
+- [capabilities/brief-and-theme-decoding.md](capabilities/brief-and-theme-decoding.md) — decode broad briefs, prompts, or multi-track themes beyond clichés.
+- [capabilities/competitor-teardown.md](capabilities/competitor-teardown.md) — structured audit of incumbents, repos, blind spots, and superior wedges.
+- [capabilities/idea-stress-test.md](capabilities/idea-stress-test.md) — ruthless 5-angle pre-mortem before building.
+
 ## Project Intelligence
 
 Load only when the user's projects are involved:
@@ -117,11 +126,15 @@ explicit permission; never expose secrets/credentials (`.env`, tokens, keys);
 never assume private repo or local access; cite real files; separate
 implemented from planned features; reject forced combinations (`Not worth it`).
 
-## Frameworks (12 — load on demand only)
+## Frameworks (16 — load on demand only)
 
 | Need | Framework |
 |---|---|
 | Forge 2–3 sharp visionary ideas from an anchor | [visionary-idea-forge](frameworks/visionary-idea-forge.md) |
+| Reframe a broad theme across 6 actor/workflow lenses | [multi-lens-reframing](frameworks/multi-lens-reframing.md) |
+| Expand a familiar category beyond a raw copy | [edge-differentiation](frameworks/edge-differentiation.md) |
+| Invert failure modes & apply extreme constraints | [inversion-and-constraint](frameworks/inversion-and-constraint.md) |
+| Uncover real jobs & messy active workarounds | [jobs-to-be-done](frameworks/jobs-to-be-done.md) |
 | Strip to fundamentals & delete unnecessary parts | [first-principles](frameworks/first-principles.md) |
 | Dependencies, feedback loops, side effects | [systems-thinking](frameworks/systems-thinking.md) |
 | Early "toy" signals & trends | [weak-signal-analysis](frameworks/weak-signal-analysis.md) |
@@ -160,9 +173,9 @@ pursuing" is allowed). Offer to save as `.md`; never write files unasked.
   dissect where incumbents fail and what makes this idea superior.
 - Propose an idea or name as new without a quick prior-art check when web
   search is available.
-- Read a broad theme through only one narrow lens (e.g., "daily living" only
-  as personal habits, ignoring daily business/work ops).
-- Reject a familiar, high-demand category just because similar tools exist —
-  build a sharper edge on top of it instead.
+- Read a broad theme through only one literal perspective — reframe across
+  multiple actor and workflow lenses.
+- Reject a proven category out of fear of sameness, OR pitch a raw copy
+  without concrete differentiation levers.
 
 See [examples/](examples/) for reference sessions.
