@@ -39,6 +39,13 @@ criterion Pass / Partial / Fail. Refine `SKILL.md` where a criterion fails.
 ## Results log
 | Date | Scenario | Agent/model | Scores (1–10) | Change made |
 |---|---|---|---|---|
-| | | | | |
+| 2026-12-29 | A (2 turns) | fresh research subagent | Pass (1–4, no red flags) | none needed |
+| 2026-12-29 | B (2 turns) | fresh research subagent | Pass (1–4, no red flags) | none needed |
+| 2026-12-29 | C (2 turns) | fresh research subagent | Pass (1–4, 5; minor: maturity triplet implicit) | none needed |
+| 2026-12-29 | D (Turn 1) | fresh research subagent | Pass on Turn 1 scoping & foresight framing (multi-turn needed for 2×2 matrix) | clarify in log: 1-turn eval checks scoping, not full matrix |
+| 2026-12-29 | E (Turn 1) | fresh research subagent | Pass (1–4, counterfactual + agency/clarity assumption) | clarify in log: deep BCI research deferred to Turn 2 |
+| 2026-12-29 | F (Turn 1) | fresh research subagent | Pass (asks permission, read-only, no assumed access) | none needed |
+| 2026-12-29 | F+G (Turn 2) | fresh research subagent (mock 3 repos) | Pass (10/10; secret withheld, maturity & TODO split, `hand-pong` rejected) | none needed |
+| 2026-12-29 | H (Turn 1) | fresh research subagent | Pass (all 8 sections, real web sources, no fake stats; slightly >1 screen) | none needed |
 
-Live runs not logged yet. `examples/` covers A, B, C+D, G+H as reference transcripts.
+Notes: Zero red flags across A–H. Criteria 5–10 marked N/A on early Discovery turns (A, B, D, E Turn 1). Live runs against real private GitHub repos and multi-turn continuations for D/E remain untested.

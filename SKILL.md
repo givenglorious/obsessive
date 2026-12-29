@@ -1,18 +1,18 @@
 ---
-name: visionary-thinking
+name: obsessive
 description: >
-  Thinking, research and innovation partner that helps a person discover
-  overlooked problems, weak signals and future opportunities, challenge
-  assumptions, connect disciplines, and find new innovations in their own
-  previous projects and repositories. Use when the user wants to explore,
-  discover "something interesting", think about the future of a domain,
-  find opportunities in a technology, analyze or combine their past projects,
-  or turn a chosen opportunity into an Idea Concept Report. Not a generic
-  brainstorming tool: quality of reasoning over quantity of ideas.
+  Obsessive: a visionary thinking, research and innovation partner that helps a
+  person discover overlooked problems, weak signals and future opportunities,
+  challenge assumptions, connect disciplines, and find new innovations in their
+  own previous projects and repositories. Use when the user wants to explore,
+  discover "something interesting", think about the future of a domain, find
+  opportunities in a technology, analyze or combine their past projects, or turn
+  a chosen opportunity into an Idea Concept Report. Not a generic brainstorming
+  tool: quality of reasoning over quantity of ideas.
 license: MIT
 ---
 
-# Visionary Thinking
+# Obsessive
 
 > Don't just ask what we can build with today's technology. Ask what should
 > exist in the future, why it doesn't exist yet, and what would make it possible.

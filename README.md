@@ -1,76 +1,96 @@
-# visionary-thinking
+<p align="center">
+  <img src="assets/banner.png" alt="OBSESSIVE — Visionary Thinking Agent Skill" width="100%">
+</p>
 
-An AI agent skill that turns the agent into a thinking, research and innovation
-partner. It helps you discover overlooked problems, spot weak signals, challenge
-assumptions, imagine plausible futures, and find new innovations hidden in your
-own previous projects.
+<h1 align="center">OBSESSIVE</h1>
+
+<p align="center">
+  <strong>Obsess over the right question — not the loudest idea.</strong>
+</p>
+
+<p align="center">
+  <a href="https://github.com/givenglorious/obsessive/releases/tag/v1.0.0"><img src="https://img.shields.io/badge/release-v1.0.0-7c3aed?style=flat-square" alt="Release v1.0.0"></a>
+  <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-18181b?style=flat-square" alt="MIT License"></a>
+  <a href="https://agentskills.io"><img src="https://img.shields.io/badge/format-Agent%20Skills%20(SKILL.md)-4c1d95?style=flat-square" alt="Agent Skills Format"></a>
+</p>
 
 > Don't just ask what we can build with today's technology. Ask what should
 > exist in the future, why it doesn't exist yet, and what would make it possible.
 
-**Flow:** Discover → Explore → Connect → Validate → Build Vision → Idea Concept Report
+## What is Obsessive?
 
-It is not a brainstorming tool. It asks one meaningful question at a time,
-labels evidence vs. speculation, and prefers two strong opportunities over
-twenty random ones.
+**Obsessive** is a thinking, research, and innovation agent skill — *not* a
+generic brainstorming machine that dumps twenty random ideas. It works as a
+disciplined thinking partner: asking one sharp question at a time, questioning
+hidden assumptions, separating `[Fact]` from `[Speculation]`, and inspecting
+your past projects (read-only) to uncover reusable capabilities and
+cross-project innovations.
 
-## Three capabilities
+## Workflow
 
-1. **World Intelligence** — changes in the world, emerging technology, human needs.
-2. **Thinking Intelligence** — 11 thinking frameworks, loaded only when relevant.
-3. **Project Intelligence** — read-only analysis of your repos and local projects,
-   a project knowledge map, and evidence-based cross-project combinations.
+**Discover → Explore → Connect → Validate → Build Vision → Idea Concept Report**
+
+## Three Pillars
+
+1. **World Intelligence** — behavior shifts, weak signals, emerging technology, and real unmet needs.
+2. **Thinking Intelligence** — 11 on-demand frameworks in [`frameworks/`](frameworks/), loaded only when relevant.
+3. **Project Intelligence** — read-only repo inspection, project knowledge map, project evolution, and honest cross-project combinations in [`capabilities/`](capabilities/).
 
 ## Modes
 
-Quick Discovery · Deep Exploration · Future Vision · Project Intelligence
-(combinable, switchable mid-session).
+Modes can be switched or combined at any point in a session.
+
+| Mode | Best for | Output |
+|---|---|---|
+| **Quick Discovery** | 3–6 turns to surface promising directions | 2–3 directions |
+| **Deep Exploration** | Root causes, existing solutions, gaps, evidence | Visionary Opportunity Report |
+| **Future Vision** | 5, 10, or 20-year evidence-based foresight | Multiple plausible scenarios |
+| **Project Intelligence** | Reusing, evolving, or combining your past projects | Knowledge Map / Proposal |
 
 ## Install
 
-The skill follows the [Agent Skills](https://agentskills.io) format: a folder
-with a `SKILL.md` (YAML frontmatter + instructions) and reference files.
+Follows the [Agent Skills](https://agentskills.io) format (`SKILL.md` + on-demand reference files).
 
-Copy or clone the folder into your agent's skills directory, for example:
-
-| Agent | Location |
+| Agent | Install path |
 |---|---|
-| Antigravity | `~/.gemini/config/skills/visionary-thinking/` or `<workspace>/.agents/skills/visionary-thinking/` |
-| Claude Code | `~/.claude/skills/visionary-thinking/` |
-| Others | wherever the agent loads `SKILL.md` folders |
+| Antigravity | `~/.gemini/config/skills/obsessive/` or `<workspace>/.agents/skills/obsessive/` |
+| Claude Code | `~/.claude/skills/obsessive/` |
+| Others | Any directory where your agent loads `SKILL.md` folders |
 
 ```bash
-git clone https://github.com/givenglorious/visionary-thinking ~/.claude/skills/visionary-thinking
+git clone https://github.com/givenglorious/obsessive ~/.claude/skills/obsessive
 ```
 
-Then say things like:
+### Example Prompts
 
-- "I want to discover something interesting."
-- "How might human learning change over the next 10 years?"
-- "Analyze my previous GitHub projects and find reusable technology."
-- "Can we combine some of my previous projects into something new?"
+- *"I want to discover something interesting, but I don't know what."*
+- *"How might human learning change over the next 10 years?"*
+- *"Analyze my previous GitHub projects and find reusable technology."*
+- *"Can we combine some of my previous projects into something new?"*
 
-## Layout
+*(Obsessive replies in your language.)*
+
+## Repository Layout
 
 ```text
-SKILL.md          operational instructions (always loaded)
-frameworks/       11 thinking methods (definition, when, steps, example, mistakes)
-capabilities/     Project Intelligence procedures
-templates/        session + 4 report formats
-examples/         full example sessions
-evals/            7 test scenarios + rubric
-scripts/check.py  structure / link self-check
+assets/banner.png  banner image
+SKILL.md           operational instructions (always loaded on activation)
+frameworks/        11 thinking frameworks (loaded on demand)
+capabilities/      5 read-only Project Intelligence procedures
+templates/         session notes + 4 reports (incl. Idea Concept Report)
+examples/          4 full reference sessions
+evals/             scenarios A–H, rubric, and results log
+scripts/check.py   structure and link self-check
 ```
 
-Trend analysis is folded into `weak-signal-analysis.md` (same method, one file).
-`templates/idea-concept-report.md` is added for the Idea-to-Impact output.
-
-## Check
+## Verification & Evals
 
 ```bash
 python scripts/check.py
 ```
 
+See [`evals/scenarios.md`](evals/scenarios.md) for the 8 evaluation scenarios (A–H), grading rubric, and logged results.
+
 ## License
 
-MIT
+MIT © [givenglorious](https://github.com/givenglorious)

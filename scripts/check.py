@@ -12,19 +12,25 @@ if not fm:
     errors.append("SKILL.md: missing YAML frontmatter")
 else:
     name = re.search(r"^name:\s*(\S+)", fm.group(1), re.M)
-    if not name or name.group(1) != "visionary-thinking":
-        errors.append("SKILL.md: name must be 'visionary-thinking'")
+    if not name or name.group(1) != "obsessive":
+        errors.append("SKILL.md: name must be 'obsessive'")
     if not re.search(r"^description:", fm.group(1), re.M):
         errors.append("SKILL.md: missing description")
 if len(skill.splitlines()) > 500:
     errors.append("SKILL.md: over 500 lines, move detail to reference files")
 
 for md in ROOT.rglob("*.md"):
-    for target in re.findall(r"\]\(([^)#\s]+\.md)\)", md.read_text(encoding="utf-8")):
+    text = md.read_text(encoding="utf-8")
+    for target in re.findall(r"\]\(([^)#\s]+\.(?:md|png|jpg|jpeg|svg|webp))\)", text):
         if "://" in target:
             continue
         if not (md.parent / target).resolve().exists():
             errors.append(f"{md.relative_to(ROOT)}: broken link -> {target}")
+    for target in re.findall(r'src="([^"#\s]+)"', text):
+        if "://" in target:
+            continue
+        if not (md.parent / target).resolve().exists():
+            errors.append(f"{md.relative_to(ROOT)}: broken asset src -> {target}")
 
 for d in ["frameworks", "capabilities", "templates", "examples"]:
     if not any((ROOT / d).glob("*.md")):
