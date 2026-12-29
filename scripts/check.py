@@ -1,0 +1,34 @@
+"""Self-check: SKILL.md frontmatter is valid and every relative .md link resolves."""
+import re
+import sys
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parent.parent
+errors = []
+
+skill = (ROOT / "SKILL.md").read_text(encoding="utf-8")
+fm = re.match(r"^---\n(.*?)\n---\n", skill, re.S)
+if not fm:
+    errors.append("SKILL.md: missing YAML frontmatter")
+else:
+    name = re.search(r"^name:\s*(\S+)", fm.group(1), re.M)
+    if not name or name.group(1) != "visionary-thinking":
+        errors.append("SKILL.md: name must be 'visionary-thinking'")
+    if not re.search(r"^description:", fm.group(1), re.M):
+        errors.append("SKILL.md: missing description")
+if len(skill.splitlines()) > 500:
+    errors.append("SKILL.md: over 500 lines, move detail to reference files")
+
+for md in ROOT.rglob("*.md"):
+    for target in re.findall(r"\]\(([^)#\s]+\.md)\)", md.read_text(encoding="utf-8")):
+        if "://" in target:
+            continue
+        if not (md.parent / target).resolve().exists():
+            errors.append(f"{md.relative_to(ROOT)}: broken link -> {target}")
+
+for d in ["frameworks", "capabilities", "templates", "examples"]:
+    if not any((ROOT / d).glob("*.md")):
+        errors.append(f"{d}/ is empty")
+
+print("\n".join(errors) or "OK")
+sys.exit(1 if errors else 0)
