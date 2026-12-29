@@ -1,94 +1,79 @@
-# Example — Open Exploration (Quick Discovery)
+# Example — Open Exploration (Obsessive Voice + Forge by Turn 2)
 
-Shows: no initial idea, one question at a time, no premature ideation,
-ends with an Idea Concept Report in Indonesian (user's language).
+Shows: zero fluff, ≤60-word Turn 1 with direct GitHub access option, no leaked
+stage labels, 2 concrete visionary Idea Cards forged on Turn 2, crisp 1-screen
+Idea Concept Report on Turn 3.
 
 ---
 
-**User:** Saya mau menemukan sesuatu yang menarik, tapi belum tahu apa.
+**User:** Saya mau bikin proyek AI yang visioner, tapi belum punya ide.
 
-**Agent:** Kita mulai dari rasa penasaran, bukan ide. Mana yang paling dekat
-dengan kamu?
-1. Bidang yang kamu lihat sehari-hari (sekolah, kerja, kesehatan, …)
-2. Sesuatu yang sering bikin frustrasi
-3. Teknologi yang ingin kamu pahami potensinya
-4. Pertanyaan tentang masa depan
+**Agent:** Kita cari ide yang layak dibela — bukan daftar generik. Mulai dari mana?
+1. **Akses GitHub / folder proyekmu** — bedah repo lama (read-only) cari peluang baru.
+2. **Satu gesekan nyata** — masalah yang bikin kamu atau orang sekitar kesal.
+3. **Gelombang teknologi** — hal yang hari ini terasa seperti "mainan" tapi besar 5–10 tahun lagi.
+4. **Bidang bebas** — sebut satu topik yang bikin penasaran.
 
-**User:** Pendidikan. Saya sering ngajar adik kelas.
+**User:** Pendidikan. Aku sering ngajar adik kelas — mereka hafal rumus tapi sebenarnya nggak paham.
 
-**Agent:** Saat ngajar, kapan kamu merasa "dia sebenarnya belum paham",
-padahal jawabannya benar?
+**Agent:** Akar masalahnya jelas: **menilai alasan itu mahal, jadi sekolah cuma menilai jawaban akhir** `[Assumption]`. Dua ide visioner dari celah itu:
 
-**User:** Sering. Mereka hafal rumus tapi nggak bisa jelasin kenapa.
+### 1. Misconception Mirror
+- **Ide:** Asisten belajar yang membaca *penjelasan* siswa untuk mendiagnosis salah konsep di balik jawaban — bukan menilai benar/salah.
+- **Celah / yang dihapus:** Menghapus budaya "koreksi skor akhir"; meminjam pola medis *diagnose before treating*.
+- **Gelombang (Why now / Toy):** Biaya LLM membaca teks bebas jatuh drastis `[Fact]`; tutor AI masih dipandang "mainan PR", padahal nilai terbesarnya ada di diagnostik penalaran.
+- **Utility Delta × Reach:** Lompatan besar untuk tiap guru (1 guru bisa petakan celah 200 murid sekaligus).
+- **Realitas & risiko:** `[Hypothesis]` — salah tuduh miskonsepsi pada penjelasan singkat/bahasa tidak baku bisa merusak kepercayaan diri siswa.
 
-**Agent:** Itu observasi penting. *(Stage 2)* Beberapa hal yang terlihat:
-- [Fact, dari pengalamanmu] jawaban benar ≠ pemahaman.
-- [Assumption] sebagian besar penilaian di sekolah hanya mengecek jawaban akhir.
+### 2. Reverse Tutor
+- **Ide:** Sistem di mana siswa *mengajar* AI yang sengaja berperan sebagai murid bingung — pemahaman diuji dari seberapa jelas siswa meluruskan kesalahan AI.
+- **Celah / yang dihapus:** Membalik peran tutor dan menghapus ujian hafalan tertutup (bisa bikin siswa susah nyontek).
+- **Gelombang (Why now / Toy):** Dialog suara/teks AI real-time makin murah `[Fact]`, sehingga "ujian lisan 1-on-1" bisa diskalakan.
+- **Utility Delta × Reach:** Lebih dalam dari kuis; relevan untuk siswa SMP–kuliah dan pelatihan kerja.
+- **Realitas & risiko:** `[Speculation]` — siswa bisa bosan jika peran AI terasa dibuat-buat atau terlalu lambat menguji konsep inti.
 
-*(Stage 3, Root Cause)* Kenapa sistem menilai jawaban, bukan cara berpikir?
-Dugaanku: menilai penjelasan itu mahal dan lambat untuk guru. Menurutmu benar?
+Mana yang mau kita bedah sampai tuntas jadi **Idea Concept Report** — **#1**, **#2**, atau ada asumsi yang mau kamu bantah dulu?
 
-**User:** Iya, guru saya punya 200 murid.
-
-**Agent:** *(Stage 4, Technology Convergence)* Yang berubah sekarang: model
-bahasa bisa membaca penjelasan bebas dengan biaya rendah [Fact]. Tapi
-keandalannya mendiagnosis miskonsepsi masih [Hypothesis].
-
-*(Stage 5)* Satu peluang:
-> Siswa dan guru tidak bisa melihat celah pemahaman karena menilai penjelasan
-> itu mahal. Alat yang ada hanya cek jawaban akhir. Model bahasa kini membuat
-> penilaian penjelasan jadi murah.
-
-*(Stage 7)* Sebelum lanjut: sudah ada riset dan produk "AI tutor" — yang
-belum jelas dari sumber yang aku cek adalah fokus pada *diagnosis proses
-berpikir*. Mau kita jadikan konsep?
-
-**User:** Iya.
+**User:** #1.
 
 **Agent:**
 
-# Idea Concept Report — Intelligent Learning Assistant
+# Idea Concept Report — Misconception Mirror
 
 ### 1. Idea
-Platform belajar yang memahami proses berpikir pengguna, bukan sekadar menilai
-jawaban benar atau salah.
+Asisten belajar yang mendiagnosis *cara berpikir* siswa dari penjelasan bebasnya, bukan sekadar menilai jawaban benar atau salah.
 
 ### 2. Problem
-Siswa bisa menjawab benar tanpa paham. Guru dengan banyak murid tidak punya
-waktu membaca penjelasan satu per satu.
+Siswa bisa menjawab benar karena hafalan tanpa paham konsep. Guru dengan banyak murid tidak sempat membaca alasan tertulis satu per satu.
 
 ### 3. User Workflow
-1. User memilih topik pembelajaran.
-2. AI memberikan pertanyaan interaktif dan meminta user menjelaskan alasannya.
-3. Sistem mengidentifikasi kesenjangan pemahaman.
-4. Materi disesuaikan dengan kebutuhan belajar.
-5. User mendapatkan feedback dan melihat perkembangan belajar.
+1. Siswa memilih topik dan menjawab satu soal konseptual.
+2. Siswa menulis (atau mengucapkan) alasan singkat di balik jawabannya.
+3. Sistem menampilkan *dugaan* celah pemahaman dan meminta konfirmasi ("Apakah ini maksudmu?").
+4. Sistem memberi satu contoh pembanding agar siswa meluruskan konsepnya sendiri.
+5. Siswa menjelaskan ulang; guru mendapat ringkasan anonim miskonsepsi terbanyak di kelas.
 
 ### 4. Expected Impact
-- Individu: membantu memahami konsep secara lebih mendalam.
-- Pendidikan: membuka peluang pembelajaran yang lebih adaptif.
-- Jangka panjang: berpotensi mengubah cara sekolah memahami perkembangan
-  siswa (harapan, belum terbukti).
+- **Siswa:** Lebih sadar letak salah paham sejak dini *(diharapkan, belum terbukti)*.
+- **Guru:** Tahu konsep mana yang macet tanpa mengoreksi ratusan paragraf manual *(diharapkan, belum terbukti)*.
+- **Jangka panjang:** Menggeser evaluasi dari hafalan jawaban ke kejernihan penalaran *(diharapkan, belum terbukti)*.
 
 ### 5. Potential Risks
-- Salah menilai pemahaman → tampilkan alasan penilaian, guru bisa koreksi.
-- Privasi data belajar → simpan minimal, data milik siswa.
-- Ketergantungan berlebihan pada AI → AI bertanya, bukan memberi jawaban.
+- **Salah diagnosis** → tampilkan sebagai *hipotesis*, bukan vonis; sediakan koreksi guru.
+- **Bias bahasa tidak baku** → uji variasi gaya bahasa dan sediakan input suara.
+- **Privasi & ketergantungan AI** → data minimal; AI bertanya balik, bukan memberi jawaban akhir.
 
 ### 6. Innovation Value
-Fokus pada proses berpikir, bukan hasil akhir. Tidak ditemukan alat yang
-berfokus pada diagnosis miskonsepsi dari penjelasan di sumber yang dicek.
+Berfokus pada *diagnostik penalaran berbasis konfirmasi*, bukan skor akhir. Dalam sumber yang dicek, banyak AI tutor menahan jawaban — belum banyak yang teruji khusus mendiagnosis miskonsepsi di konteks bahasa lokal.
 
 ### 7. Feasibility
 | Dimension | Assessment |
 |---|---|
-| Technical feasibility | Medium — model bisa membaca teks; akurasi diagnosis belum teruji |
-| Complexity | Low untuk prototype |
+| Technical feasibility | Medium — teks bisa dianalisis, tapi akurasi diagnosis belum stabil |
+| Complexity | Low untuk prototipe uji |
 | Potential impact | High jika diagnosis akurat |
-| Main challenge | Akurasi diagnosis miskonsepsi |
-| Validation | Bandingkan diagnosis AI dengan penilaian guru |
+| Main challenge | Akurasi pada penjelasan singkat/tidak baku |
+| Validation | Bandingkan diagnosis AI vs label guru |
 
 ### 8. First Step
-Kumpulkan 30 penjelasan siswa untuk satu topik. Minta AI mendiagnosis celah
-pemahaman, lalu bandingkan dengan penilaian guru. Jika cocok ≥ sebagian besar
-kasus, lanjut; jika tidak, cari tahu jenis kesalahan apa yang terlewat.
+Kumpulkan 20–30 penjelasan siswa untuk satu topik rawan miskonsepsi. Bandingkan diagnosis AI dengan label 1–2 guru. **Lanjut** jika mayoritas cocok dan membantu siswa; **berhenti/pivot** jika sering salah tuduh.
