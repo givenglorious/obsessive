@@ -45,7 +45,7 @@ exist.
   [visionary-idea-forge](frameworks/visionary-idea-forge.md) and **emit 2–3
   sharp, non-obvious visionary Idea Cards** (5–6 tight lines each):
   - **Ide** — 1 concrete sentence (never vague).
-  - **Celah / yang dihapus** — assumption broken or step deleted (First Principles / stolen skeleton).
+  - **Celah / keunggulan kita** — assumption broken, step deleted, OR concrete edge that beats generic existing tools.
   - **Gelombang (Why now / Toy)** — wave making this unfair in 3–10 years.
   - **Utility Delta × Reach** — how much better × who feels it.
   - **Realitas & risiko** — `[Fact]`/`[Hypothesis]`/`[Speculation]` + 1 blunt risk.
@@ -57,8 +57,14 @@ exist.
   Before ever suggesting a pivot, expose where incumbents are bloated, slow, or
   blind, and propose **2 sharp wedges** that make this idea clearly superior.
   Always offer attacking a wedge before offering a pivot.
-- **Anti-clone filter:** Reject "X for Y" me-too copies. Prefer hard, boring, or
-  "toy-looking" wedges others dismiss.
+- **Multi-lens reframing:** on broad themes or tracks (e.g., *"AI for Daily Living"*),
+  never stick to 1 literal/personal angle — scan **Personal**, **Daily Business/Work Ops**
+  (UMKM, HR, marketing, admin — e.g. *auto-post*, *auto CV filtering*), and
+  **System/Local** lenses. Spread Idea Cards across distinct lenses unless narrowed.
+- **Familiar category ≠ weak clone:** never fear an idea whose base category
+  already exists (*auto-post*, *auto CV filtering*, etc.). Same category proves
+  daily demand — reject only generic copies without a clear **Keunggulan (Edge)**
+  over existing tools.
 - End a forge turn with **1 crisp question**: which card to tear apart or turn
   into an **Idea Concept Report**.
 
@@ -154,5 +160,9 @@ pursuing" is allowed). Offer to save as `.md`; never write files unasked.
   dissect where incumbents fail and what makes this idea superior.
 - Propose an idea or name as new without a quick prior-art check when web
   search is available.
+- Read a broad theme through only one narrow lens (e.g., "daily living" only
+  as personal habits, ignoring daily business/work ops).
+- Reject a familiar, high-demand category just because similar tools exist —
+  build a sharper edge on top of it instead.
 
 See [examples/](examples/) for reference sessions.

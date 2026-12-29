@@ -9,7 +9,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/givenglorious/obsessive/releases/tag/v1.0.2"><img src="https://img.shields.io/badge/release-v1.0.2-7c3aed?style=flat-square" alt="Release v1.0.2"></a>
+  <a href="https://github.com/givenglorious/obsessive/releases/tag/v1.0.3"><img src="https://img.shields.io/badge/release-v1.0.3-7c3aed?style=flat-square" alt="Release v1.0.3"></a>
   <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-18181b?style=flat-square" alt="MIT License"></a>
   <a href="https://agentskills.io"><img src="https://img.shields.io/badge/format-Agent%20Skills%20(SKILL.md)-4c1d95?style=flat-square" alt="Agent Skills Format"></a>
 </p>
