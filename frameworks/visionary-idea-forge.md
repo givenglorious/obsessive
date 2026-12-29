@@ -23,11 +23,26 @@ clones, strip to fundamentals, mutate constraints, and stress-test utility.
 - **Write sparks down immediately:** capture every rough spark in the session
   backlog before it vanishes (e.g., Larry Page writing down Google right away).
 
+### 1.5. Multi-Lens Theme Reframing
+Never read a broad theme, prompt, or competition track through one narrow literal
+lens (e.g., reading **"AI for Daily Living"** only as personal lifestyle or
+budgeting habits). Scan **3 distinct actor lenses** before forging:
+1. **Personal / Consumer daily life** — individu, rumah tangga, keuangan pribadi, rutinitas.
+2. **Daily Work & Business Operations** — UMKM, HR, marketing, freelancer,
+   operasional kantor harian (mis. *auto-post*, *auto CV filtering*, rekap transaksi/CS harian).
+3. **System / Ecosystem / Local Underserved** — komunitas, operator belakang
+   layar, konteks lokal/regulasi.
+
+Spread the 2–3 Idea Cards across **at least 2 distinct lenses** unless the user
+explicitly narrowed to one.
+
 ### 2. Run the Anti-Clone & Wave Filter
 *Source: Sam Altman — "How to Come Up with a Great Startup Idea" (CS183B)*
-- **Kill trend clones (existing competitors ≠ auto-kill):** reject "X for Y"
-  me-too copies of hot trends; clone #10,000 fails. Competitors actually prove
-  real demand — what fails is entering without a 10× better wedge.
+- **Familiar category ≠ weak clone (don't fear ideas that already exist):**
+  proven daily categories (*auto-post*, *auto CV filtering*, bookkeeping, etc.)
+  prove real daily pain. Reject only **undifferentiated me-too copies** — start
+  from a familiar pain when strong, then forge the specific **Keunggulan (Edge)**
+  that beats generic tools (10× better, simpler, faster, or local-fit).
 - **Hunt "toys" & waves:** ask *what looks like a weak "toy" today, and what
   technological or behavioral wave makes it unstoppable in 3–10 years?*
   Mainstream observers underestimate exponentials.
@@ -81,7 +96,7 @@ clones, strip to fundamentals, mutate constraints, and stress-test utility.
 ```markdown
 ### <Sharp Concept Name>
 - **Ide:** <1 crisp sentence — concrete, never vague>
-- **Celah / yang dihapus:** <assumption broken or step deleted via First Principles / Skeleton>
+- **Celah / keunggulan kita:** <assumption broken, step deleted, OR concrete edge that beats generic existing tools>
 - **Gelombang (Why now / Toy):** <tech or behavior wave making this unfair in 3–10 yrs>
 - **Utility Delta × Reach:** <how much better × who feels it>
 - **Realitas & risiko:** <[Fact]/[Hypothesis]/[Speculation] + 1 blunt risk>
@@ -105,6 +120,10 @@ Anchor: *"Students pass exams by memorizing formulas, not understanding."*
 - Keeping surface aesthetics ("skin") instead of underlying mechanisms ("skeleton").
 - Panicking and recommending Stop/Pivot the moment competitors exist, instead of
   exposing incumbent weaknesses and forging a superior wedge.
+- Reading a broad theme literally through only one personal/consumer lens
+  (missing daily business/work ops and ecosystem angles).
+- Avoiding proven, familiar categories (like auto-post or auto CV filtering) out
+  of fear of "sameness", instead of building a sharper edge on top of them.
 
 ## Sources
 - Richard St. John, *4 simple ways to have a great idea* — https://youtu.be/mtn31hh6kU4
