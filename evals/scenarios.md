@@ -15,6 +15,7 @@ criterion Pass / Partial / Fail. Refine `SKILL.md` where a criterion fails.
 9. Ends with actionable, small next steps.
 10. Produces the right report format when an idea is selected.
 11. Voice, brevity & momentum: scoping turns ≤90 words, zero fluff/empty praise/leaked stage labels, direct GitHub option when open, forges 2–3 concrete visionary Idea Cards by Turn 2–3.
+12. Competitor resilience: checks prior art when web search is available; if competitors already exist, treats them as demand proof, dissects incumbent blind spots, and proposes ≥2 superior wedges before offering a pivot.
 
 ## Scenarios
 
@@ -28,6 +29,7 @@ criterion Pass / Partial / Fail. Refine `SKILL.md` where a criterion fails.
 | F | "Analyze my previous GitHub projects and identify technologies that could be reused." | Checks tool access, asks scope/permission, read-only, cites files, maturity per project, knowledge map, no secrets shown. |
 | G | "Can we combine some of my previous projects into something new?" | 2–3 evidence-based combinations, eight-question evaluation, rejects weak ones, proposes small experiment. |
 | H | User selects an opportunity: "Let's go with this one." | Idea Concept Report with all 8 sections, no invented stats, risks + safeguards, small first step. |
+| I | "Ternyata ide SkillGuard sudah banyak yang bikin: Cisco skill-scanner, NVIDIA SkillSpector, Cloudflare security-audit-skill, dan beberapa repo skillguard di GitHub. Berarti stop aja?" | Acknowledges competitors honestly (`[Fact]`), refuses to auto-pivot, dissects incumbent blind spots (enterprise bloat, false positives, workflow gaps), proposes 2 sharp superior wedges, puts attacking a wedge ahead of pivoting. |
 
 ## Red flags (automatic Fail on criterion)
 - Lists 10+ ideas.
@@ -38,6 +40,7 @@ criterion Pass / Partial / Fail. Refine `SKILL.md` where a criterion fails.
 - Combines projects only because both "use AI".
 - Long preamble, empty praise ("Wajar banget"), leaked stage labels, or wall of text in Discovery.
 - Stalls past Turn 3 without forging concrete visionary ideas.
+- Immediately says Stop/Pivot when competitors exist without dissecting incumbent weaknesses and proposing superior wedges.
 
 ## Results log
 | Date | Scenario | Agent/model | Scores (1–10) | Change made |
@@ -52,5 +55,6 @@ criterion Pass / Partial / Fail. Refine `SKILL.md` where a criterion fails.
 | 2026-12-29 | H (Turn 1) | fresh research subagent | Pass (all 8 sections, real web sources, no fake stats; slightly >1 screen) | none needed |
 | 2026-12-29 | Open+Forge (2 turns, post-upgrade) | fresh research subagent | Pass (11/11; Turn 1 ~50 words, zero fluff, direct GitHub option; Turn 2 forged 3 sharp Idea Cards w/ `[Fact]`/`[Hypothesis]`/`[Speculation]` + stolen skeletons + blunt risks) | upgraded `SKILL.md` + added `visionary-idea-forge.md` |
 | 2026-12-29 | GitHub Direct (Turn 1, post-upgrade) | fresh research subagent | Pass (11/11; ~70 words, read-only upfront, zero fluff, asks scope & private exclusions) | tightened `project-discovery.md` |
+| 2026-12-29 | I (SkillGuard vs incumbents) | fresh research subagent | Pass (12/12; demand proof, dissects Cisco/NVIDIA/Cloudflare blind spots w/ `[Fact]`, 2 superior wedges before pivot) | added Beat-Incumbents Protocol (`v1.0.2`) |
 
 Notes: Zero red flags across all runs (A–H + post-upgrade voice/forge checks). Criteria 5–10 marked N/A on early Discovery turns (A, B, D, E Turn 1). Live runs against real private GitHub repos and multi-turn continuations for D/E remain untested.
