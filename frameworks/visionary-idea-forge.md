@@ -24,25 +24,20 @@ clones, strip to fundamentals, mutate constraints, and stress-test utility.
   backlog before it vanishes (e.g., Larry Page writing down Google right away).
 
 ### 1.5. Multi-Lens Theme Reframing
-Never read a broad theme, prompt, or competition track through one narrow literal
-lens (e.g., reading **"AI for Daily Living"** only as personal lifestyle or
-budgeting habits). Scan **3 distinct actor lenses** before forging:
-1. **Personal / Consumer daily life** — individu, rumah tangga, keuangan pribadi, rutinitas.
-2. **Daily Work & Business Operations** — UMKM, HR, marketing, freelancer,
-   operasional kantor harian (mis. *auto-post*, *auto CV filtering*, rekap transaksi/CS harian).
-3. **System / Ecosystem / Local Underserved** — komunitas, operator belakang
-   layar, konteks lokal/regulasi.
+Never read a broad theme, prompt, or track through a single literal lens. Load
+[multi-lens-reframing](multi-lens-reframing.md) and scan at least **3 distinct
+actor/context lenses** (individual, business/operator daily workflows,
+institutional/backstage, edge/local context) before forging.
 
 Spread the 2–3 Idea Cards across **at least 2 distinct lenses** unless the user
 explicitly narrowed to one.
 
 ### 2. Run the Anti-Clone & Wave Filter
 *Source: Sam Altman — "How to Come Up with a Great Startup Idea" (CS183B)*
-- **Familiar category ≠ weak clone (don't fear ideas that already exist):**
-  proven daily categories (*auto-post*, *auto CV filtering*, bookkeeping, etc.)
-  prove real daily pain. Reject only **undifferentiated me-too copies** — start
-  from a familiar pain when strong, then forge the specific **Keunggulan (Edge)**
-  that beats generic tools (10× better, simpler, faster, or local-fit).
+- **Familiar category → expanded edge (never raw copy):** a proven category
+  signals real recurring pain. Reject only **undifferentiated raw copies** —
+  apply ≥2 structural levers from [edge-differentiation](edge-differentiation.md)
+  to build an undeniable edge over generic existing tools.
 - **Hunt "toys" & waves:** ask *what looks like a weak "toy" today, and what
   technological or behavioral wave makes it unstoppable in 3–10 years?*
   Mainstream observers underestimate exponentials.
@@ -74,6 +69,7 @@ explicitly narrowed to one.
   into a testable hypothesis immediately.
 
 ### 4.5. Prior-Art Check & Beat-Incumbents Protocol
+*(For deeper teardowns, load [competitor-teardown](../capabilities/competitor-teardown.md).)*
 - **Quick prior-art check first:** when web search is available, check whether
   the concept or name already exists *before* presenting Idea Cards (never pitch
   an already-taken name blindly). No web tool? Mark
@@ -120,10 +116,10 @@ Anchor: *"Students pass exams by memorizing formulas, not understanding."*
 - Keeping surface aesthetics ("skin") instead of underlying mechanisms ("skeleton").
 - Panicking and recommending Stop/Pivot the moment competitors exist, instead of
   exposing incumbent weaknesses and forging a superior wedge.
-- Reading a broad theme literally through only one personal/consumer lens
-  (missing daily business/work ops and ecosystem angles).
-- Avoiding proven, familiar categories (like auto-post or auto CV filtering) out
-  of fear of "sameness", instead of building a sharper edge on top of them.
+- Reading a broad theme literally through only one perspective instead of
+  scanning multiple actor and workflow lenses.
+- Avoiding proven categories out of fear of sameness, OR pitching a raw copy
+  without applying concrete differentiation levers.
 
 ## Sources
 - Richard St. John, *4 simple ways to have a great idea* — https://youtu.be/mtn31hh6kU4

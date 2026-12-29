@@ -9,7 +9,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/givenglorious/obsessive/releases/tag/v1.0.3"><img src="https://img.shields.io/badge/release-v1.0.3-7c3aed?style=flat-square" alt="Release v1.0.3"></a>
+  <a href="https://github.com/givenglorious/obsessive/releases/tag/v1.1.0"><img src="https://img.shields.io/badge/release-v1.1.0-7c3aed?style=flat-square" alt="Release v1.1.0"></a>
   <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-18181b?style=flat-square" alt="MIT License"></a>
   <a href="https://agentskills.io"><img src="https://img.shields.io/badge/format-Agent%20Skills%20(SKILL.md)-4c1d95?style=flat-square" alt="Agent Skills Format"></a>
 </p>
@@ -32,8 +32,8 @@ through weak assumptions, separates `[Fact]` from `[Speculation]`, and forges
 ## Three Pillars
 
 1. **World Intelligence** — behavior shifts, weak signals, emerging technology, and real unmet needs.
-2. **Thinking Intelligence** — 12 on-demand frameworks in [`frameworks/`](frameworks/), led by **Visionary Idea Forge** (St. John, Altman, Musk, and creative-systems moves).
-3. **Project Intelligence** — read-only repo inspection, project knowledge map, project evolution, and honest cross-project combinations in [`capabilities/`](capabilities/).
+2. **Thinking Intelligence** — 16 on-demand frameworks in [`frameworks/`](frameworks/), led by **Visionary Idea Forge**, **Multi-Lens Reframing**, **Edge Differentiation**, **Inversion & Constraints**, and **Jobs-to-be-Done**.
+3. **Strategy & Project Intelligence** — 8 operational capabilities in [`capabilities/`](capabilities/): brief/theme decoding, competitor teardown, pre-mortem stress-test, plus read-only repo inspection, knowledge mapping, project evolution, and cross-project combinations.
 
 ## Modes
 
@@ -74,11 +74,11 @@ git clone https://github.com/givenglorious/obsessive ~/.claude/skills/obsessive
 ```text
 assets/banner.png  banner image
 SKILL.md           operational instructions (always loaded on activation)
-frameworks/        12 thinking frameworks (incl. Visionary Idea Forge)
-capabilities/      5 read-only Project Intelligence procedures
+frameworks/        16 thinking frameworks (incl. Visionary Idea Forge, Multi-Lens, Edge Diff)
+capabilities/      8 capabilities (5 Project Intelligence + Brief Decode, Teardown, Stress-Test)
 templates/         session notes + 4 reports (incl. Idea Concept Report)
 examples/          4 full reference sessions
-evals/             scenarios A–H, rubric, and results log
+evals/             scenarios A–K, rubric, and results log
 scripts/check.py   structure and link self-check
 ```
 
@@ -88,7 +88,7 @@ scripts/check.py   structure and link self-check
 python scripts/check.py
 ```
 
-See [`evals/scenarios.md`](evals/scenarios.md) for the 8 evaluation scenarios (A–H), grading rubric, and logged results.
+See [`evals/scenarios.md`](evals/scenarios.md) for the 11 evaluation scenarios (A–K), grading rubric, and logged results.
 
 ## License
 
