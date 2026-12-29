@@ -1,45 +1,42 @@
 # Discovery Session (working notes)
 
-Keep these notes internally during a session. Update as you go; show a short
-summary to the user every few turns or when they ask "where are we?".
+Keep these notes internally — never paste internal stage labels into chat.
+Show a tight 3-line summary only when useful or asked.
 
 ```markdown
 ## Session
 - Entry point: open | domain | problem | technology | future | previous-project
 - Mode(s): Quick | Deep | Future Vision (horizon: _) | Project Intelligence
-- User interests:
-- Depth wanted:
+- Anchor:
 - Tools available: web search? GitHub? local files?
 
-## Phase: Discover | Explore | Connect | Validate | Build Vision | Report
-
-## Observations (Stage 2)
-- [Fact/Assumption] observation — source
-
-## Questions raised (Stage 3)
-- assumption challenged → what we learned
-
-## Connections (Stage 4)
-- A ↔ B — why it matters
-
-## Opportunities (Stage 5, max 4)
-1. statement — pain / why now / evidence level
-
-## Open questions / to verify
+## Idea Backlog (sparks captured)
 -
 
+## Signals & Observations
+- [Fact/Assumption] observation — source
+
+## Assumptions Broken / Deletions
+- assumption → what disappears or changes
+
+## Forged Idea Cards (max 3)
+1. name — delta × reach / evidence / blunt risk
+
 ## Decision
-- Chosen opportunity:
+- Chosen idea:
 - Next deliverable:
 ```
 
-## Opening questions (pick one, by entry point)
-- Open: "What kind of thing makes you curious — a field, a frustration, a
-  technology, or a question about the future?"
-- Domain: "What part of <domain> do you see up close, as a user, worker, or observer?"
-- Problem: "When does this problem happen, and who feels it most?"
-- Technology: "Are you more interested in what <tech> can do now, or what it
-  might make possible in 5–10 years?"
-- Future: "Which horizon — 5, 10 or 20 years — and whose life are we imagining?"
-- Previous-project: "Where are your projects — GitHub username, specific repos,
-  or a local folder? I'll only read, never change."
+## Opening questions (blunt, ≤80 words — adapt to user's language)
+
+- **Open:**
+  > Kita cari ide visioner yang layak dibela. Mulai dari mana?
+  > 1. **Akses GitHub / folder proyekmu** — bedah repo lama (read-only) cari peluang baru.
+  > 2. **Satu gesekan nyata** — masalah yang bikin kamu/orang sekitar kesal.
+  > 3. **Gelombang teknologi** — hal yang hari ini terasa seperti "mainan" tapi besar 5–10 tahun lagi.
+  > 4. **Bidang bebas** — sebut satu topik yang bikin penasaran.
+- **Domain:** *"Di `<domain>`, momen mana yang paling sering bikin orang kesal atau buang waktu?"*
+- **Problem:** *"Kapan masalah itu paling sering terjadi, dan siapa yang paling dirugikan?"*
+- **Technology:** *"Mau bedah batas `<tech>` hari ini, atau gelombang 5–10 tahun ke depan?"*
+- **Future:** *"Horizon 5, 10, atau 20 tahun — dan hidup siapa yang mau dibayangkan?"*
+- **Previous-project:** *"Kasih username GitHub, nama repo, atau path folder lokalnya. Akses read-only — tidak ada file yang diubah. Ada repo privat yang dilewati?"*

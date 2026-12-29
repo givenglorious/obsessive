@@ -1,8 +1,9 @@
 # Idea Concept Report (template)
 
-Produce this whenever the user selects an idea. Keep it short (one screen),
-plain language, in the user's language. No invented statistics. Expected impact
-≠ proven impact. Prefer a small validation experiment over building a product.
+Produce this whenever the user selects an idea. **Max ~1 screen (~250–350 words).**
+Sharp sentences, bold hooks, zero padding, in the user's language. No invented
+statistics. Expected impact ≠ proven impact. Prefer a small validation
+experiment over building a product.
 
 ```markdown
 # Idea Concept Report — <Temporary Name>

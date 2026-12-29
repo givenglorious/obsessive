@@ -12,10 +12,10 @@ Before asking for anything, check which tools exist in this environment:
 Never assume. If a tool is missing, say so and offer alternatives
 (user pastes READMEs, describes projects, or shares a public URL).
 
-## 2. Ask for scope and permission
-Ask one question that covers scope:
-> "Which projects should I look at — a GitHub username, specific repos, or a
-> local folder? I'll only read files, never change anything."
+## 2. Ask for scope and permission (blunt, 2 lines)
+> *"Kasih username GitHub, nama repo, atau path folder lokalnya. Akses read-only — saya tidak ubah file apa pun. Ada repo privat yang mau dilewati?"*
+>
+> *(EN: "Share your GitHub username, repo names, or local folder path. Read-only — nothing gets modified. Any private repos to skip?")*
 
 - Private repos and local folders: get explicit permission first.
 - Ask whether any project is confidential and should be excluded.
