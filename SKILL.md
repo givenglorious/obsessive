@@ -102,6 +102,9 @@ exist.
 - **Deep Exploration** — root causes, research, existing solutions, Visionary Opportunity Report.
 - **Future Vision** — 5/10/20-year horizon, 2×2 scenarios ([strategic-foresight](frameworks/strategic-foresight.md)).
 - **Project Intelligence** — read-only repo analysis, knowledge map, evolution, cross-project ideas.
+- **Game Forge** — indie game hooks, loops, clip moments & 48h greybox tests ([game-idea-forge](capabilities/game-idea-forge.md)).
+- **Roast / Graveyard-to-Gold** — brutal 1-screen idea roast or dead-repo Wrapped ([roast-and-graveyard](capabilities/roast-and-graveyard.md)).
+- **Domain Forges** — Micro-SaaS/Extensions, Agents/MCP/Skills, Content Formats, & Trend Arbitrage ([domain-forges](capabilities/domain-forges.md)).
 
 Combined examples: *Deep + Project Intelligence*, *Future Vision + Project Intelligence*.
 
@@ -127,6 +130,9 @@ a verified `[Fact]` source.
 - [capabilities/brief-and-theme-decoding.md](capabilities/brief-and-theme-decoding.md) — decode broad briefs, prompts, or multi-track themes beyond clichés.
 - [capabilities/competitor-teardown.md](capabilities/competitor-teardown.md) — structured audit of incumbents, repos, blind spots, and superior wedges.
 - [capabilities/idea-stress-test.md](capabilities/idea-stress-test.md) — ruthless 5-angle pre-mortem before building.
+- [capabilities/game-idea-forge.md](capabilities/game-idea-forge.md) — indie games (`2s Hook × 30s Loop × Clip-ability × Solo Scope`).
+- [capabilities/roast-and-graveyard.md](capabilities/roast-and-graveyard.md) — brutal idea roast & GitHub Graveyard-to-Gold Wrapped.
+- [capabilities/domain-forges.md](capabilities/domain-forges.md) — Micro-SaaS, Agents/MCP/Skills, Content Formats & Trend Arbitrage.
 
 ## Project Intelligence
 
@@ -176,6 +182,8 @@ pursuing" is allowed). Offer to save as `.md`; never write files unasked.
 
 - **Discovery Session (internal scratchpad):** [templates/discovery-session.md](templates/discovery-session.md).
 - **Idea Concept Report** (default final output): [templates/idea-concept-report.md](templates/idea-concept-report.md).
+- **One-Page Game Pitch** (for game concepts): [templates/one-page-game-pitch.md](templates/one-page-game-pitch.md).
+- **Execution Handoff (`BUILD_SPEC.md` / `GREYBOX_SPEC.md`):** [templates/build-spec-handoff.md](templates/build-spec-handoff.md) — offer at the end of any chosen report so the user can hand straight to a coding agent; never write files unasked.
 - **Visionary Opportunity Report**: [templates/visionary-opportunity-report.md](templates/visionary-opportunity-report.md).
 - **Project Intelligence Report**: [templates/project-intelligence-report.md](templates/project-intelligence-report.md).
 - **Cross-Project Innovation Proposal**: [templates/cross-project-innovation-proposal.md](templates/cross-project-innovation-proposal.md).

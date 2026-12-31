@@ -1,70 +1,80 @@
 <p align="center">
-  <img src="assets/banner.png" alt="OBSESSIVE — AI Agent Skill for Finding Ideas Worth Building" width="100%">
+  <img src="assets/banner.png" alt="OBSESSIVE — Step #0 Before Vibe-Coding" width="100%">
 </p>
 
 <h1 align="center">OBSESSIVE</h1>
 
 <p align="center">
-  <strong>Obsess over the right question — not the loudest idea.</strong>
+  <strong>Step #0 before vibe-coding. Obsess over the right question — not the loudest idea.</strong>
 </p>
 
 <p align="center">
-  <a href="https://github.com/givenglorious/obsessive/releases/tag/v1.1.1"><img src="https://img.shields.io/badge/release-v1.1.1-7c3aed?style=flat-square" alt="Release v1.1.1"></a>
+  <a href="https://github.com/givenglorious/obsessive/releases/tag/v1.2.0"><img src="https://img.shields.io/badge/release-v1.2.0-7c3aed?style=flat-square" alt="Release v1.2.0"></a>
   <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-18181b?style=flat-square" alt="MIT License"></a>
   <a href="https://agentskills.io"><img src="https://img.shields.io/badge/format-Agent%20Skills%20(SKILL.md)-4c1d95?style=flat-square" alt="Agent Skills Format"></a>
 </p>
 
-**Don't know what to build next?** Staring at a blank page, a broad hackathon theme, or old repos collecting dust?
+> Use **Obsessive** to find an idea actually worth building — then hand
+> `BUILD_SPEC.md` or `GREYBOX_SPEC.md` to your coding agent (`ponytail`,
+> `superpowers`, Claude Code, Cursor, Antigravity) to ship it without bloat.
 
-**Obsessive** is an AI agent skill that helps you find **an idea actually worth building** — not a generic list of 20 random AI ideas. It asks 1–2 sharp questions (or reads your past GitHub repos, read-only), looks at the problem from angles others miss, checks what already exists, and gives you 2–3 concrete ideas with clear edges and a 1-screen plan to test them.
+## Install
 
-> Don't just ask what we can build with today's technology. Ask what should
-> exist in the future, why it doesn't exist yet, and what would make it possible.
+```bash
+npx skills add givenglorious/obsessive
+```
 
-## When to Use Obsessive
+Or copy/clone manually into your agent's skills folder:
 
-- **"I have no idea what to build."** — Starts from a real frustration, curiosity, or tech shift instead of forcing random ideas.
-- **"I have a broad theme (hackathon, thesis, startup) and don't want a cliché."** — Looks at the same theme through multiple lenses (personal life, daily business ops, backstage operators, local edge cases) so you get genuinely different angles.
-- **"My idea already has competitors — should I quit?"** — Treats competitors as proof of demand, breaks down where they are slow or bloated, and shows how to make your version clearly better.
-- **"I already built several projects — what can I make from them?"** — Inspects your GitHub or local folders (read-only, never exposes secrets) and spots reusable components or useful cross-project combinations.
-
-## How It Works
-
-1. **Lock an anchor (1–2 quick turns)** — no endless warm-up questions, no walls of text.
-2. **Forge 2–3 sharp Idea Cards** — each shows the idea, what makes it better than existing tools, why now, who feels the impact, `[Fact]` vs `[Hypothesis]`, and 1 honest risk.
-3. **Turn your pick into an Idea Concept Report** — a 1-screen plain-language brief covering the problem, user flow, impact, risks, feasibility, and the smallest first experiment before writing full code.
-
-## Modes
-
-Switch or combine modes anytime during a session.
-
-| Mode | Best for | Output |
-|---|---|---|
-| **Quick Discovery** | Fast answers when you're stuck on what to build | 2–3 sharp Idea Cards |
-| **Deep Exploration** | Digging into root causes, existing tools, and real gaps | Visionary Opportunity Report |
-| **Future Vision** | Thinking 5, 10, or 20 years ahead | Multiple plausible scenarios |
-| **Project Intelligence** | Finding new ideas inside your past repos (read-only) | Knowledge Map / Proposal |
-
-## Install & Try It
-
-Follows the [Agent Skills](https://agentskills.io) format (`SKILL.md` + on-demand reference files).
-
-| Agent | Install path |
+| Agent | Path |
 |---|---|
 | Antigravity | `~/.gemini/config/skills/obsessive/` or `<workspace>/.agents/skills/obsessive/` |
 | Claude Code | `~/.claude/skills/obsessive/` |
-| Others | Any directory where your agent loads `SKILL.md` folders |
+| Cursor / Codex / Others | Any directory where your agent loads `SKILL.md` folders |
 
 ```bash
 git clone https://github.com/givenglorious/obsessive ~/.claude/skills/obsessive
 ```
 
-### Starter Prompts
+## Before vs After (5-Second Proof)
+
+### App / Micro-SaaS
+*Prompt: "Give me an AI idea for small local businesses."*
+
+| Default AI | With **Obsessive** |
+|---|---|
+| Dumps a generic list: *"AI chatbot, AI invoice tool, AI social scheduler..."* | Asks 1 sharp anchor question → emits **2–3 Idea Cards** across distinct lenses (*operator ops*, *backstage*, *local edge*) |
+| Invents fake stats (*"saves 40% of your time!"*) | Zero invented percentages; tags **`[Fact]` / `[Hypothesis]` / `[Speculation]`** |
+| Panics when competitors exist (*"already crowded, pivot"*) | Dissects real incumbents, exposes blind spots, and proposes **2 superior wedges** |
+| Ends with vague motivation | Outputs a 1-screen **Idea Concept Report** + 48h **`BUILD_SPEC.md`** handoff |
+
+### Indie Game
+*Prompt: "Give me a solo indie horror/co-op game idea I can ship fast."*
+
+| Default AI | With **Obsessive** (Game Forge) |
+|---|---|
+| *"Walk through a dark haunted hallway collecting keys with jump scares."* | Applies **`2s Hook × 30s Core Loop × Clip-ability × Solo-Dev Scope`** |
+| Gives a bloated RPG/open-world wishlist | Hard **Cut List** (forbids lore, cutscenes, and complex inventories in v0) |
+| No hook for Steam, itch.io, or TikTok | Designs the exact **2-second GIF** and **streamer clip moment** first |
+| Tells you to build everything at once | **48-Hour Greybox Kill-Test** + **`GREYBOX_SPEC.md`** (white boxes + 3 SFX; kill if 3 friends don't react in 5 min) |
+
+## What Obsessive Solves
+
+- **Blank page** — *"I don't know what to build."* Locks a real friction or tech wave in 1–2 fast turns.
+- **Broad themes** — Hackathon, thesis, or startup briefs reframed across 6 distinct lenses so you skip the obvious cliché.
+- **Crowded markets** — Treats incumbents as demand proof, exposes where they break, and builds a sharper edge (never auto-pivots).
+- **Indie games** — Dedicated Game Forge + One-Page Game Pitch built for clips, replayable loops, and solo scope.
+- **Brutal Roast & GitHub Graveyard-to-Gold** — 1-screen ruthless idea roast (`Zombie / Cliché / Sharp Wedge / Gold`) or a *"Developer Wrapped"* audit of dead GitHub repos (read-only, secret-safe).
+- **Domain Packs** — On-demand Micro-SaaS/Extensions (buyer & first 10 users), Agents/MCP/Skills, Content Formats, and Contrarian Trend Arbitrage.
+- **48h Execution Handoff** — Turns any chosen idea into `BUILD_SPEC.md` or `GREYBOX_SPEC.md` ready for your coding agent.
+
+## Starter Prompts
 
 - *"I don't know what to build yet — help me find an idea worth doing."*
-- *"I have a broad hackathon theme: `<paste theme>`. Give me 3 non-cliché angles."*
-- *"This idea already has big competitors — is there a sharper way to beat them?"*
-- *"Read my GitHub repos (read-only) and tell me what new idea I can build from them."*
+- *"Forge 3 solo indie game ideas using Three.js/Godot with a real 2-second hook — no clichés."*
+- *"Roast my idea: an AI app that summarizes PDFs for students."*
+- *"Bedah kuburan repo GitHub-ku (read-only) — cari 1 proyek 48 jam dari aset lama."*
+- *"This idea already has big competitors — how do I beat them instead of pivoting?"*
 
 *(Obsessive replies in your language.)*
 
@@ -72,13 +82,13 @@ git clone https://github.com/givenglorious/obsessive ~/.claude/skills/obsessive
 
 ```text
 assets/banner.png  banner image
-SKILL.md           core rules (loaded when activated)
-frameworks/        16 thinking tools (idea forge, multi-lens reframing, differentiation, inversion, JTBD, foresight, etc.)
-capabilities/      8 workflows (brief decoding, competitor teardown, stress-test + 5 read-only repo analysis guides)
-templates/         session notes + 4 report templates (including the 1-screen Idea Concept Report)
+SKILL.md           core rules, turn budget, and routing (lean, always loaded on activation)
+frameworks/        16 thinking tools (idea forge, multi-lens, edge diff, inversion, JTBD, foresight, etc.)
+capabilities/      11 on-demand modules (Game Forge, Roast/Graveyard, Domain Forges, Brief Decode, Teardown, Stress-Test, 5 repo guides)
+templates/         7 templates (Idea Concept Report, One-Page Game Pitch, BUILD_SPEC/GREYBOX_SPEC, etc.)
 examples/          4 full sample sessions
-evals/             11 test scenarios (A–K), rubric, and logged results
-scripts/check.py   checks frontmatter and broken links
+evals/             13 test scenarios (A–M), rubric, and logged results
+scripts/check.py   validates frontmatter, links, asset paths, and orphan markdown files
 ```
 
 ## Check & Contribute
