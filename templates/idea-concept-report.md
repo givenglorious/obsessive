@@ -49,3 +49,7 @@ why now. "Not found in sources checked" — never "first ever".>
 <The smallest meaningful experiment, what it tests, and what result would
 mean "continue" vs. "stop".>
 ```
+
+End by offering: *"Want me to turn this into a `BUILD_SPEC.md` ready for your
+coding agent?"* (See [build-spec-handoff](build-spec-handoff.md); never write
+files unasked.)

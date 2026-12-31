@@ -16,8 +16,8 @@ else:
         errors.append("SKILL.md: name must be 'obsessive'")
     if not re.search(r"^description:", fm.group(1), re.M):
         errors.append("SKILL.md: missing description")
-if len(skill.splitlines()) > 500:
-    errors.append("SKILL.md: over 500 lines, move detail to reference files")
+if len(skill.splitlines()) > 220:
+    errors.append("SKILL.md: over 220 lines — keep core instructions lean, move detail to reference files")
 
 for md in ROOT.rglob("*.md"):
     text = md.read_text(encoding="utf-8")

@@ -31,7 +31,7 @@ Forbidden before the core loop is fun:
 
 ### 7. 48-Hour Greybox Kill-Test
 Build using **white boxes + 3 sound effects** in 48 hours.
-**Pass:** 3 friends laugh or tense up inside the first 5 minutes without explanation.
+**Pass:** 3 playtesters spontaneously laugh, tense up, or ask for "one more run" inside the first 5 minutes without explanation.
 **Kill:** they look confused, ask "what do I do?", or stop reacting quickly.
 ```
 
