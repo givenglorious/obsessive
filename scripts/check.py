@@ -36,5 +36,25 @@ for d in ["frameworks", "capabilities", "templates", "examples"]:
     if not any((ROOT / d).glob("*.md")):
         errors.append(f"{d}/ is empty")
 
+# Orphan check: every markdown file under frameworks/, capabilities/, templates/
+# must be reachable via relative .md links starting from SKILL.md.
+start = (ROOT / "SKILL.md").resolve()
+reachable = {start}
+queue = [start]
+while queue:
+    cur = queue.pop(0)
+    for target in re.findall(r"\]\(([^)#\s]+\.md)\)", cur.read_text(encoding="utf-8")):
+        if "://" in target:
+            continue
+        dest = (cur.parent / target).resolve()
+        if dest.exists() and dest not in reachable:
+            reachable.add(dest)
+            queue.append(dest)
+
+for d in ["frameworks", "capabilities", "templates"]:
+    for md in sorted((ROOT / d).glob("*.md")):
+        if md.resolve() not in reachable:
+            errors.append(f"{md.relative_to(ROOT)}: orphan markdown file (not linked from SKILL.md graph)")
+
 print("\n".join(errors) or "OK")
 sys.exit(1 if errors else 0)

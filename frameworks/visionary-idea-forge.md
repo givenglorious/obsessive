@@ -73,7 +73,7 @@ explicitly narrowed to one.
 - **Quick prior-art check first:** when web search is available, check whether
   the concept or name already exists *before* presenting Idea Cards (never pitch
   an already-taken name blindly). No web tool? Mark
-  `[Assumption — prior art belum dicek]`.
+  `[Assumption — prior art not checked]`.
 - **Never auto-pivot when competitors exist.** Even giant incumbents prove the
   problem is real; they rarely kill a sharp wedge.
 - **Run the 3-step Out-Execute Audit BEFORE ever suggesting a pivot:**
@@ -88,14 +88,14 @@ explicitly narrowed to one.
   offer **pivot** only as the final option. Recommend `Stop` only if no credible
   wedge survives scrutiny.
 
-### 5. Emit Compact Idea Cards (max 2–3)
+### 5. Emit Compact Idea Cards (max 2–3; translate field labels to the user's language)
 ```markdown
 ### <Sharp Concept Name>
-- **Ide:** <1 crisp sentence — concrete, never vague>
-- **Celah / keunggulan kita:** <assumption broken, step deleted, OR concrete edge that beats generic existing tools>
-- **Gelombang (Why now / Toy):** <tech or behavior wave making this unfair in 3–10 yrs>
-- **Utility Delta × Reach:** <how much better × who feels it>
-- **Realitas & risiko:** <[Fact]/[Hypothesis]/[Speculation] + 1 blunt risk>
+- **Idea:** <1 crisp sentence — concrete, never vague>
+- **Gap / Our Edge:** <assumption broken, step deleted, or concrete edge beating generic tools>
+- **Wave (Why now / Toy):** <tech or behavior wave making this unfair in 3–10 yrs>
+- **Utility Delta × Reach:** <qualitative leap × who feels it — no invented percentages>
+- **Reality & Risk:** <[Fact]/[Hypothesis]/[Speculation] + 1 blunt risk>
 ```
 Close with **one sharp question**: which card to stress-test into an
 **Idea Concept Report**, or which assumption to tear apart.
@@ -120,6 +120,8 @@ Anchor: *"Students pass exams by memorizing formulas, not understanding."*
   scanning multiple actor and workflow lenses.
 - Avoiding proven categories out of fear of sameness, OR pitching a raw copy
   without applying concrete differentiation levers.
+- Inventing percentages or numeric estimates (e.g., "30–50% faster") even under
+  `[Hypothesis]` instead of using qualitative comparisons.
 
 ## Sources
 - Richard St. John, *4 simple ways to have a great idea* — https://youtu.be/mtn31hh6kU4

@@ -2,8 +2,9 @@
 
 Produce this whenever the user selects an idea. **Max ~1 screen (~250–350 words).**
 Sharp sentences, bold hooks, zero padding, in the user's language. No invented
-statistics. Expected impact ≠ proven impact. Prefer a small validation
-experiment over building a product.
+percentages or numeric estimates even as `[Hypothesis]` — use qualitative
+comparisons unless citing a `[Fact]` source. Expected impact ≠ proven impact.
+Prefer a small validation experiment over building a product.
 
 ```markdown
 # Idea Concept Report — <Temporary Name>

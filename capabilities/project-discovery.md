@@ -38,6 +38,6 @@ Details per repo: [github-analysis.md](github-analysis.md).
 - Never print or quote secrets, API keys, tokens, passwords, `.env` contents,
   private keys, or personal data. If found, say "a credential file exists at
   `path` (not shown)" and suggest the user rotate it if it is committed.
-- Skip `node_modules`, build output, large binaries, and datasets.
+- Skip `node_modules`, `.venv`, `venv`, `__pycache__`, `.git`, `dist`, `build`, large binaries, and datasets.
 - With many repos, list them first (name, description, language, last update)
   and let the user choose which to analyze deeply.
