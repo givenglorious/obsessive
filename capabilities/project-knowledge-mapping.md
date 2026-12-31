@@ -42,3 +42,4 @@ User Projects
 - Strength: Strong (data/pipeline fit), Medium (shared tech or domain), Weak (only both "use AI").
 - Weak relations are not combination candidates.
 - Keep the map; reuse it for later questions in the session.
+- Stop after presenting the audit + map (Turn 2) and ask which projects or combinations to explore next — save cross-project combinations & Idea Cards for Turn 3.

@@ -20,17 +20,17 @@ Idea Concept Report on Turn 3.
 
 ### 1. Misconception Mirror
 - **Ide:** Asisten belajar yang membaca *penjelasan* siswa untuk mendiagnosis salah konsep di balik jawaban — bukan menilai benar/salah.
-- **Celah / yang dihapus:** Menghapus budaya "koreksi skor akhir"; meminjam pola medis *diagnose before treating*.
+- **Celah / Keunggulan:** Menghapus budaya "koreksi skor akhir"; meminjam pola medis *diagnose before treating*.
 - **Gelombang (Why now / Toy):** Biaya LLM membaca teks bebas jatuh drastis `[Fact]`; tutor AI masih dipandang "mainan PR", padahal nilai terbesarnya ada di diagnostik penalaran.
-- **Utility Delta × Reach:** Lompatan besar untuk tiap guru (1 guru bisa petakan celah 200 murid sekaligus).
-- **Realitas & risiko:** `[Hypothesis]` — salah tuduh miskonsepsi pada penjelasan singkat/bahasa tidak baku bisa merusak kepercayaan diri siswa.
+- **Utility Delta × Reach:** Lompatan besar untuk tiap guru (1 guru bisa petakan celah ratusan murid sekaligus).
+- **Realitas & Risiko:** `[Hypothesis]` — salah tuduh miskonsepsi pada penjelasan singkat/bahasa tidak baku bisa merusak kepercayaan diri siswa.
 
 ### 2. Reverse Tutor
 - **Ide:** Sistem di mana siswa *mengajar* AI yang sengaja berperan sebagai murid bingung — pemahaman diuji dari seberapa jelas siswa meluruskan kesalahan AI.
-- **Celah / yang dihapus:** Membalik peran tutor dan menghapus ujian hafalan tertutup (bisa bikin siswa susah nyontek).
+- **Celah / Keunggulan:** Membalik peran tutor dan menghapus ujian hafalan tertutup (bisa bikin siswa susah nyontek).
 - **Gelombang (Why now / Toy):** Dialog suara/teks AI real-time makin murah `[Fact]`, sehingga "ujian lisan 1-on-1" bisa diskalakan.
 - **Utility Delta × Reach:** Lebih dalam dari kuis; relevan untuk siswa SMP–kuliah dan pelatihan kerja.
-- **Realitas & risiko:** `[Speculation]` — siswa bisa bosan jika peran AI terasa dibuat-buat atau terlalu lambat menguji konsep inti.
+- **Realitas & Risiko:** `[Speculation]` — siswa bisa bosan jika peran AI terasa dibuat-buat atau terlalu lambat menguji konsep inti.
 
 Mana yang mau kita bedah sampai tuntas jadi **Idea Concept Report** — **#1**, **#2**, atau ada asumsi yang mau kamu bantah dulu?
 
