@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/banner.png" alt="OBSESSIVE — Visionary Thinking Agent Skill" width="100%">
+  <img src="assets/banner.png" alt="OBSESSIVE — AI Agent Skill for Finding Ideas Worth Building" width="100%">
 </p>
 
 <h1 align="center">OBSESSIVE</h1>
@@ -14,39 +14,38 @@
   <a href="https://agentskills.io"><img src="https://img.shields.io/badge/format-Agent%20Skills%20(SKILL.md)-4c1d95?style=flat-square" alt="Agent Skills Format"></a>
 </p>
 
+**Don't know what to build next?** Staring at a blank page, a broad hackathon theme, or old repos collecting dust?
+
+**Obsessive** is an AI agent skill that helps you find **an idea actually worth building** — not a generic list of 20 random AI ideas. It asks 1–2 sharp questions (or reads your past GitHub repos, read-only), looks at the problem from angles others miss, checks what already exists, and gives you 2–3 concrete ideas with clear edges and a 1-screen plan to test them.
+
 > Don't just ask what we can build with today's technology. Ask what should
 > exist in the future, why it doesn't exist yet, and what would make it possible.
 
-## What is Obsessive?
+## When to Use Obsessive
 
-**Obsessive** is a sharp, zero-fluff thinking and innovation agent skill —
-*not* a generic brainstorming machine that dumps twenty random ideas. It locks
-an anchor in 1–2 fast turns (or reads your repos directly, read-only), cuts
-through weak assumptions, separates `[Fact]` from `[Speculation]`, and forges
-2–3 non-obvious visionary ideas you can actually test.
+- **"I have no idea what to build."** — Starts from a real frustration, curiosity, or tech shift instead of forcing random ideas.
+- **"I have a broad theme (hackathon, thesis, startup) and don't want a cliché."** — Looks at the same theme through multiple lenses (personal life, daily business ops, backstage operators, local edge cases) so you get genuinely different angles.
+- **"My idea already has competitors — should I quit?"** — Treats competitors as proof of demand, breaks down where they are slow or bloated, and shows how to make your version clearly better.
+- **"I already built several projects — what can I make from them?"** — Inspects your GitHub or local folders (read-only, never exposes secrets) and spots reusable components or useful cross-project combinations.
 
-## Workflow
+## How It Works
 
-**Discover → Explore → Connect → Validate → Build Vision → Idea Concept Report**
-
-## Three Pillars
-
-1. **World Intelligence** — behavior shifts, weak signals, emerging technology, and real unmet needs.
-2. **Thinking Intelligence** — 16 on-demand frameworks in [`frameworks/`](frameworks/), led by **Visionary Idea Forge**, **Multi-Lens Reframing**, **Edge Differentiation**, **Inversion & Constraints**, and **Jobs-to-be-Done**.
-3. **Strategy & Project Intelligence** — 8 operational capabilities in [`capabilities/`](capabilities/): brief/theme decoding, competitor teardown, pre-mortem stress-test, plus read-only repo inspection, knowledge mapping, project evolution, and cross-project combinations.
+1. **Lock an anchor (1–2 quick turns)** — no endless warm-up questions, no walls of text.
+2. **Forge 2–3 sharp Idea Cards** — each shows the idea, what makes it better than existing tools, why now, who feels the impact, `[Fact]` vs `[Hypothesis]`, and 1 honest risk.
+3. **Turn your pick into an Idea Concept Report** — a 1-screen plain-language brief covering the problem, user flow, impact, risks, feasibility, and the smallest first experiment before writing full code.
 
 ## Modes
 
-Modes can be switched or combined at any point in a session.
+Switch or combine modes anytime during a session.
 
 | Mode | Best for | Output |
 |---|---|---|
-| **Quick Discovery** | 2–3 crisp turns to lock anchor & forge ideas | 2–3 Idea Cards |
-| **Deep Exploration** | Root causes, existing solutions, gaps, evidence | Visionary Opportunity Report |
-| **Future Vision** | 5, 10, or 20-year evidence-based foresight | Multiple plausible scenarios |
-| **Project Intelligence** | Reusing, evolving, or combining your past projects | Knowledge Map / Proposal |
+| **Quick Discovery** | Fast answers when you're stuck on what to build | 2–3 sharp Idea Cards |
+| **Deep Exploration** | Digging into root causes, existing tools, and real gaps | Visionary Opportunity Report |
+| **Future Vision** | Thinking 5, 10, or 20 years ahead | Multiple plausible scenarios |
+| **Project Intelligence** | Finding new ideas inside your past repos (read-only) | Knowledge Map / Proposal |
 
-## Install
+## Install & Try It
 
 Follows the [Agent Skills](https://agentskills.io) format (`SKILL.md` + on-demand reference files).
 
@@ -60,35 +59,37 @@ Follows the [Agent Skills](https://agentskills.io) format (`SKILL.md` + on-deman
 git clone https://github.com/givenglorious/obsessive ~/.claude/skills/obsessive
 ```
 
-### Example Prompts
+### Starter Prompts
 
-- *"I want to discover something interesting, but I don't know what."*
-- *"How might human learning change over the next 10 years?"*
-- *"Analyze my previous GitHub projects and find reusable technology."*
-- *"Can we combine some of my previous projects into something new?"*
+- *"I don't know what to build yet — help me find an idea worth doing."*
+- *"I have a broad hackathon theme: `<paste theme>`. Give me 3 non-cliché angles."*
+- *"This idea already has big competitors — is there a sharper way to beat them?"*
+- *"Read my GitHub repos (read-only) and tell me what new idea I can build from them."*
 
 *(Obsessive replies in your language.)*
 
-## Repository Layout
+## What's Inside
 
 ```text
 assets/banner.png  banner image
-SKILL.md           operational instructions (always loaded on activation)
-frameworks/        16 thinking frameworks (incl. Visionary Idea Forge, Multi-Lens, Edge Diff)
-capabilities/      8 capabilities (5 Project Intelligence + Brief Decode, Teardown, Stress-Test)
-templates/         session notes + 4 reports (incl. Idea Concept Report)
-examples/          4 full reference sessions
-evals/             scenarios A–K, rubric, and results log
-scripts/check.py   structure and link self-check
+SKILL.md           core rules (loaded when activated)
+frameworks/        16 thinking tools (idea forge, multi-lens reframing, differentiation, inversion, JTBD, foresight, etc.)
+capabilities/      8 workflows (brief decoding, competitor teardown, stress-test + 5 read-only repo analysis guides)
+templates/         session notes + 4 report templates (including the 1-screen Idea Concept Report)
+examples/          4 full sample sessions
+evals/             11 test scenarios (A–K), rubric, and logged results
+scripts/check.py   checks frontmatter and broken links
 ```
 
-## Verification & Evals
+## Check & Contribute
 
 ```bash
 python scripts/check.py
 ```
 
-See [`evals/scenarios.md`](evals/scenarios.md) for the 11 evaluation scenarios (A–K), grading rubric, and logged results.
+- Test scenarios and rubric: [`evals/scenarios.md`](evals/scenarios.md)
+- Contributing guide: [`CONTRIBUTING.md`](CONTRIBUTING.md)
+- Security policy: [`SECURITY.md`](SECURITY.md)
 
 ## License
 
