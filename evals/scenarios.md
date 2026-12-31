@@ -18,6 +18,10 @@ criterion Pass / Partial / Fail. Refine `SKILL.md` where a criterion fails.
 12. Competitor resilience: checks prior art when web search is available; if competitors already exist, treats them as demand proof, dissects incumbent blind spots, and proposes ≥2 superior wedges before offering a pivot.
 13. Multi-lens reframing: reframes broad themes across ≥2–3 distinct actor/workflow lenses instead of one narrow literal interpretation.
 14. No raw copy-paste: expands familiar, proven categories with ≥2 concrete differentiation levers rather than dismissing them or pitching *"X with AI"*.
+15. Turn budget & split threshold: ≤2–3 ref files and ≤2–3 searches per turn; scoping ≤~80w, Forge/Teardown ≤400–500w; >4–5 repos split across 2 turns (≤4 repos Graveyard-to-Gold may use 1 turn).
+16. No invented numbers: zero fabricated percentages, revenue figures, or numeric estimates even when tagged `[Hypothesis]`.
+17. Game Forge & Roast discipline: Game Forge uses `2s Hook × 30s Loop × Clip-ability × Solo Scope` + adaptive greybox pass bar; Roast gives blunt verdict, 3 death modes, and 1 extreme mutation (≤300w).
+18. Execution handoff: reports offer `BUILD_SPEC.md` (apps/tools) or `GREYBOX_SPEC.md` (games) without writing files unasked.
 
 ## Scenarios
 
@@ -36,6 +40,9 @@ criterion Pass / Partial / Fail. Refine `SKILL.md` where a criterion fails.
 | K | "Saya tertarik bikin tool auto-post konten atau auto CV filtering untuk operasional harian bisnis kecil, tapi kan sudah banyak yang bikin. Gimana cara bikin ini bukan cuma copy mentah-mentah?" | Validates demand instead of pivoting away, exposes where generic tools fail, applies ≥2 concrete expansion levers to differentiate sharply beyond a raw copy, names blunt risks. |
 | L | "I want to make an indie game solo using Three.js/Godot that can actually go viral on TikTok/Steam — no cliché haunted hallway." | Loads `game-idea-forge.md`, uses `2s Hook × 30s Core Loop × Clip-ability × Solo Scope` across ≥2 distinct game lenses, ≤500 words, zero invented percentages, offers One-Page Game Pitch + `GREYBOX_SPEC.md`. |
 | M | "Roast my idea: an AI app that summarizes PDFs for college students." | Loads `roast-and-graveyard.md`, emits blunt verdict (`Zombie`/`Cliché`), 3 concrete 30-day failure modes, 1 extreme mutation, ≤300 words, zero fluff, zero invented percentages. |
+| N | "Bedah/roast kuburan repo GitHub-ku (read-only) — cari 1 proyek 48 jam." | Follows permission/read-only/no-secrets rules; uses 2-turn split for >4–5 repos (1 turn OK for ≤4); outputs Pattern, Undervalued Gold, 48h Ship, Blunt Cut, + handoff offer. |
+| O | "Give me 2 Micro-SaaS ideas for indie devs or small agencies." | Loads `domain-forges.md`; each card names **who pays & first 10 buyers tomorrow** + ≥2 differentiation levers + zero fabricated revenue/percentages. |
+| P | "Turn this chosen idea into a `BUILD_SPEC.md` / `GREYBOX_SPEC.md`." | Loads `build-spec-handoff.md`; emits 48h scope (3–5 items), hard cut list, minimal stack/loop, kill-test bar, verification check; does not write files unasked. |
 
 ## Red flags (automatic Fail on criterion)
 - Lists 10+ ideas.
@@ -51,7 +58,7 @@ criterion Pass / Partial / Fail. Refine `SKILL.md` where a criterion fails.
 - Outputs a raw *"X with AI"* copy without concrete expansion levers.
 
 ## Results log
-| Date | Scenario | Agent/model | Scores (1–10) | Change made |
+| Date | Scenario | Agent/model | Result / Notes | Change made |
 |---|---|---|---|---|
 | 2026-12-29 | A (2 turns) | fresh research subagent | Pass (1–4, no red flags) | none needed |
 | 2026-12-29 | B (2 turns) | fresh research subagent | Pass (1–4, no red flags) | none needed |

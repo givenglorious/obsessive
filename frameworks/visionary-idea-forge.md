@@ -54,7 +54,8 @@ explicitly narrowed to one.
   middleman, fee, or component entirely before inventing anything new.
 - **Utility Delta × Reach ("Area Under the Curve"):** weigh every candidate by
   *(improvement over status quo) × (number of people affected)* — either a 10×
-  leap for a focused group or a real gain for millions.
+  leap for a focused group or a real gain for millions. For product/business
+  ideas, state who pays and why (no fabricated revenue).
 - **Assume you're wrong:** attach one blunt flaw to each idea; aim to be less wrong.
 
 ### 4. Apply Idea-Forcing Moves (if stuck or generic)
@@ -94,7 +95,7 @@ explicitly narrowed to one.
 - **Idea:** <1 crisp sentence — concrete, never vague>
 - **Gap / Our Edge:** <assumption broken, step deleted, or concrete edge beating generic tools>
 - **Wave (Why now / Toy):** <tech or behavior wave making this unfair in 3–10 yrs>
-- **Utility Delta × Reach:** <qualitative leap × who feels it — no invented percentages>
+- **Utility Delta × Reach:** <qualitative leap × who feels it — no invented percentages; for product/business ideas, state who pays and why>
 - **Reality & Risk:** <[Fact]/[Hypothesis]/[Speculation] + 1 blunt risk>
 ```
 Close with **one sharp question**: which card to stress-test into an

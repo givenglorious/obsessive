@@ -9,7 +9,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/givenglorious/obsessive/releases/tag/v1.2.0"><img src="https://img.shields.io/badge/release-v1.2.0-7c3aed?style=flat-square" alt="Release v1.2.0"></a>
+  <a href="https://github.com/givenglorious/obsessive/releases/tag/v1.2.1"><img src="https://img.shields.io/badge/release-v1.2.1-7c3aed?style=flat-square" alt="Release v1.2.1"></a>
   <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-18181b?style=flat-square" alt="MIT License"></a>
   <a href="https://agentskills.io"><img src="https://img.shields.io/badge/format-Agent%20Skills%20(SKILL.md)-4c1d95?style=flat-square" alt="Agent Skills Format"></a>
 </p>
@@ -36,27 +36,21 @@ Or copy/clone manually into your agent's skills folder:
 git clone https://github.com/givenglorious/obsessive ~/.claude/skills/obsessive
 ```
 
-## Before vs After (5-Second Proof)
+## Before vs After (Real Output)
 
-### App / Micro-SaaS
-*Prompt: "Give me an AI idea for small local businesses."*
+### 1. Indie Game Idea
+*Prompt: "Give me a solo indie game idea using Three.js/Godot that can go viral — no haunted hallway."*
 
-| Default AI | With **Obsessive** |
-|---|---|
-| Dumps a generic list: *"AI chatbot, AI invoice tool, AI social scheduler..."* | Asks 1 sharp anchor question → emits **2–3 Idea Cards** across distinct lenses (*operator ops*, *backstage*, *local edge*) |
-| Invents fake stats (*"saves 40% of your time!"*) | Zero invented percentages; tags **`[Fact]` / `[Hypothesis]` / `[Speculation]`** |
-| Panics when competitors exist (*"already crowded, pivot"*) | Dissects real incumbents, exposes blind spots, and proposes **2 superior wedges** |
-| Ends with vague motivation | Outputs a 1-screen **Idea Concept Report** + 48h **`BUILD_SPEC.md`** handoff |
+| Default AI | **Obsessive** (real output excerpt) |
+| :--- | :--- |
+| *"Walk down a dark haunted hallway collecting 5 keys with jump scares, plus a crafting system and lore notes."* | **HOUSE ODDS** *(Inversion of Player Role)*<br>**Hook (2s):** POV from *inside* a rigged arcade claw machine—subtly drop the grip mid-lift while a furious customer bangs the glass.<br>**Core Loop (30s):** Coin drop → tune slip timing to fake a near-miss → milk coins without maxing rage → survive closing shift.<br>**Clip Moment:** Dropping a jackpot plush right above the chute—then dodging a thrown soda can.<br>**Solo Scope & Cut:** One glass box in Three.js/Godot. Cut tycoon menus, city maps, and complex AI in v0.<br>**Market Edge & Risk:** `[Fact]` *Rigged Claw* already explores rigged cabinets. `[Hypothesis]` *Behind-the-glass live sabotage* pushes slapstick virality. Risk: passive waiting feels dull unless customers sabotage back.<br>→ Ends with **48h Greybox Kill-Test** + **`GREYBOX_SPEC.md`**. |
 
-### Indie Game
-*Prompt: "Give me a solo indie horror/co-op game idea I can ship fast."*
+### 2. Brutal Idea Roast
+*Prompt: "Roast my idea: an AI app that summarizes PDFs for college students."*
 
-| Default AI | With **Obsessive** (Game Forge) |
-|---|---|
-| *"Walk through a dark haunted hallway collecting keys with jump scares."* | Applies **`2s Hook × 30s Core Loop × Clip-ability × Solo-Dev Scope`** |
-| Gives a bloated RPG/open-world wishlist | Hard **Cut List** (forbids lore, cutscenes, and complex inventories in v0) |
-| No hook for Steam, itch.io, or TikTok | Designs the exact **2-second GIF** and **streamer clip moment** first |
-| Tells you to build everything at once | **48-Hour Greybox Kill-Test** + **`GREYBOX_SPEC.md`** (white boxes + 3 SFX; kill if 3 friends don't react in 5 min) |
+| Default AI | **Obsessive** (real output excerpt) |
+| :--- | :--- |
+| *"Great idea! Here are 10 features to add: flashcard mode, dark mode, gamification streaks, community sharing..."* | **Verdict:** Cliché — high demand, zero moat.<br>**3 ways it dies in 30 days:**<br>1. Free incumbents own it — `[Fact]` Google NotebookLM, Edge Copilot, ChatPDF, and Acrobat AI.<br>2. Summary ≠ learning — `[Hypothesis]` passive bullets create an illusion of mastery.<br>3. Zero switching cost — `[Hypothesis]` single-PDF uploaders collapse at semester end.<br>**1 extreme mutation:** Delete the summary. Build an **exam-gap interrogator** tied to syllabus + past exams with verbatim page citations.<br>*Accept the mutation, defend one assumption, or kill it?* |
 
 ## What Obsessive Solves
 
@@ -87,7 +81,7 @@ frameworks/        16 thinking tools (idea forge, multi-lens, edge diff, inversi
 capabilities/      11 on-demand modules (Game Forge, Roast/Graveyard, Domain Forges, Brief Decode, Teardown, Stress-Test, 5 repo guides)
 templates/         7 templates (Idea Concept Report, One-Page Game Pitch, BUILD_SPEC/GREYBOX_SPEC, etc.)
 examples/          4 full sample sessions
-evals/             13 test scenarios (A–M), rubric, and logged results
+evals/             16 test scenarios (A–P), rubric, and logged results
 scripts/check.py   validates frontmatter, links, asset paths, and orphan markdown files
 ```
 
