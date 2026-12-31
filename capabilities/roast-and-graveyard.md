@@ -5,6 +5,12 @@ Keep both crisp, evidence-backed, fair, and **free of invented percentages**.
 
 ## Mode A — Brutal Roast (`"Roast my idea: ..."`)
 
+**Trigger boundary:** Use **Brutal Roast** ONLY when the user explicitly asks to
+be roasted (*"roast my idea"*, *"roast ideku"*, *"bantai ide ini"*). When the
+user asks for an objective evaluation or test (*"is this good?"*, *"bagus
+nggak?"*, *"analyze this proposal"*), route to **Decisive Idea Evaluation** in
+[idea-stress-test](idea-stress-test.md) instead.
+
 1 screen, **≤300 words** max. Run up to 2 quick prior-art searches if web
 search is available (otherwise mark `[Assumption — prior art not checked]`).
 
