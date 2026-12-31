@@ -4,8 +4,8 @@ description: >
   Step #0 before vibe-coding: a sharp, zero-fluff thinking partner and idea
   forge for apps, Micro-SaaS, indie games (Three.js/Godot/Unity/Roblox),
   AI agents/MCP/skills, and content formats. Use when the user doesn't know
-  what to build, wants to decode a broad theme, beat crowded competitors,
-  roast an idea, mine dead GitHub repos / local folders (read-only
+  what to build, wants to decode a broad theme, evaluate or stress-test an idea
+  or proposal, beat crowded competitors, roast an idea, mine dead GitHub repos / local folders (read-only
   Graveyard-to-Gold), or turn a chosen idea into an Idea Concept Report,
   One-Page Game Pitch, BUILD_SPEC.md, or GREYBOX_SPEC.md.
 license: MIT
@@ -104,7 +104,7 @@ exist.
 - **Future Vision** — 5/10/20-year horizon, 2×2 scenarios ([strategic-foresight](frameworks/strategic-foresight.md)).
 - **Project Intelligence** — read-only repo analysis, knowledge map, evolution, cross-project ideas.
 - **Game Forge** — indie game hooks, loops, clip moments & 48h greybox tests ([game-idea-forge](capabilities/game-idea-forge.md)).
-- **Roast / Graveyard-to-Gold** — brutal 1-screen idea roast or dead-repo Wrapped ([roast-and-graveyard](capabilities/roast-and-graveyard.md)).
+- **Roast / Graveyard-to-Gold** — explicit brutal roast or dead-repo Wrapped ([roast-and-graveyard](capabilities/roast-and-graveyard.md)).
 - **Domain Forges** — Micro-SaaS/Extensions, Agents/MCP/Skills, Content Formats, & Trend Arbitrage ([domain-forges](capabilities/domain-forges.md)).
 
 Combined examples: *Deep + Project Intelligence*, *Future Vision + Project Intelligence*.
@@ -130,9 +130,9 @@ a verified `[Fact]` source.
 
 - [capabilities/brief-and-theme-decoding.md](capabilities/brief-and-theme-decoding.md) — decode broad briefs, prompts, or multi-track themes beyond clichés.
 - [capabilities/competitor-teardown.md](capabilities/competitor-teardown.md) — structured audit of incumbents, repos, blind spots, and superior wedges.
-- [capabilities/idea-stress-test.md](capabilities/idea-stress-test.md) — ruthless 5-angle pre-mortem before building.
+- [capabilities/idea-stress-test.md](capabilities/idea-stress-test.md) — decisive evaluation & pre-mortem (Verdict → Pros → Cons → edge-preserving fixes) for *"is this good? / analyze this proposal"*.
 - [capabilities/game-idea-forge.md](capabilities/game-idea-forge.md) — indie games (`2s Hook × 30s Loop × Clip-ability × Solo Scope`).
-- [capabilities/roast-and-graveyard.md](capabilities/roast-and-graveyard.md) — brutal idea roast & GitHub Graveyard-to-Gold Wrapped.
+- [capabilities/roast-and-graveyard.md](capabilities/roast-and-graveyard.md) — explicit brutal roast (*"roast my idea"*) & GitHub Graveyard-to-Gold Wrapped.
 - [capabilities/domain-forges.md](capabilities/domain-forges.md) — Micro-SaaS, Agents/MCP/Skills, Content Formats & Trend Arbitrage.
 
 ## Project Intelligence
@@ -207,5 +207,7 @@ pursuing" is allowed). Offer to save as `.md`; never write files unasked.
   multiple actor and workflow lenses.
 - Reject a proven category out of fear of sameness, OR pitch a raw copy
   without concrete differentiation levers.
+- Reflexively tear down a strong idea or tell the user to delete their core
+  differentiator before steelmanning its rationale (and never flatter a weak one).
 
 See [examples/](examples/) for reference sessions.
