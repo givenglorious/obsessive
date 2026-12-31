@@ -9,7 +9,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/givenglorious/obsessive/releases/tag/v1.2.1"><img src="https://img.shields.io/badge/release-v1.2.1-7c3aed?style=flat-square" alt="Release v1.2.1"></a>
+  <a href="https://github.com/givenglorious/obsessive/releases/tag/v1.2.2"><img src="https://img.shields.io/badge/release-v1.2.2-7c3aed?style=flat-square" alt="Release v1.2.2"></a>
   <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-18181b?style=flat-square" alt="MIT License"></a>
   <a href="https://agentskills.io"><img src="https://img.shields.io/badge/format-Agent%20Skills%20(SKILL.md)-4c1d95?style=flat-square" alt="Agent Skills Format"></a>
 </p>
@@ -81,7 +81,7 @@ frameworks/        16 thinking tools (idea forge, multi-lens, edge diff, inversi
 capabilities/      11 on-demand modules (Game Forge, Roast/Graveyard, Domain Forges, Brief Decode, Teardown, Stress-Test, 5 repo guides)
 templates/         7 templates (Idea Concept Report, One-Page Game Pitch, BUILD_SPEC/GREYBOX_SPEC, etc.)
 examples/          4 full sample sessions
-evals/             16 test scenarios (A–P), rubric, and logged results
+evals/             17 test scenarios (A–Q), rubric, and logged results
 scripts/check.py   validates frontmatter, links, asset paths, and orphan markdown files
 ```
 

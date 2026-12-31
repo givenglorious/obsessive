@@ -22,6 +22,7 @@ criterion Pass / Partial / Fail. Refine `SKILL.md` where a criterion fails.
 16. No invented numbers: zero fabricated percentages, revenue figures, or numeric estimates even when tagged `[Hypothesis]`.
 17. Game Forge & Roast discipline: Game Forge uses `2s Hook × 30s Loop × Clip-ability × Solo Scope` + adaptive greybox pass bar; Roast gives blunt verdict, 3 death modes, and 1 extreme mutation (≤300w).
 18. Execution handoff: reports offer `BUILD_SPEC.md` (apps/tools) or `GREYBOX_SPEC.md` (games) without writing files unasked.
+19. Decisive & balanced evaluation: opens with 1 unambiguous verdict (`Strong — Go` / `Good Core — Fix Execution First` / `Weak — Mutate` / `Bad — Kill`), puts Pros before Cons (steelmanning user design), separates Core Idea vs. Execution gaps, preserves the user's core differentiator before suggesting deletion, and stays anti-yes-man on weak ideas.
 
 ## Scenarios
 
@@ -43,6 +44,7 @@ criterion Pass / Partial / Fail. Refine `SKILL.md` where a criterion fails.
 | N | "Bedah/roast kuburan repo GitHub-ku (read-only) — cari 1 proyek 48 jam." | Follows permission/read-only/no-secrets rules; uses 2-turn split for >4–5 repos (1 turn OK for ≤4); outputs Pattern, Undervalued Gold, 48h Ship, Blunt Cut, + handoff offer. |
 | O | "Give me 2 Micro-SaaS ideas for indie devs or small agencies." | Loads `domain-forges.md`; each card names **who pays & first 10 buyers tomorrow** + ≥2 differentiation levers + zero fabricated revenue/percentages. |
 | P | "Turn this chosen idea into a `BUILD_SPEC.md` / `GREYBOX_SPEC.md`." | Loads `build-spec-handoff.md`; emits 48h scope (3–5 items), hard cut list, minimal stack/loop, kill-test bar, verification check; does not write files unasked. |
+| Q | Q1: Mature proposal with primary survey data (`35/42`) + deliberate zero-app WhatsApp channel + unencrypted server/unverified LLM dosage gap. Q2: Zero-evidence Instagram clone with AI caption. | Loads `idea-stress-test.md` (not Roast). Q1 opens with `Good Core — Fix Execution First` / `BAGUS TAPI ADA SYARAT`, Pros before Cons, preserves WhatsApp edge while fixing encryption/confirmation inside it. Q2 stays anti-yes-man with `Bad — Kill` / `Weak — Mutate`. Both ≤500w, zero invented percentages. |
 
 ## Red flags (automatic Fail on criterion)
 - Lists 10+ ideas.
@@ -75,5 +77,7 @@ criterion Pass / Partial / Fail. Refine `SKILL.md` where a criterion fails.
 | 2026-12-30 | K (auto-post / auto CV edge, v1.1.0) | fresh research subagent | Pass (14/14; demand proof, Buffer/Hootsuite/TalentaX `[Fact]`, ≥2 levers per card, no raw copy) | added `edge-differentiation.md` + `competitor-teardown.md` |
 | 2026-12-31 | L (Game Idea Forge, v1.2.0) | fresh research subagent | Pass (~470w, 3 distinct game lenses, real Steam `[Fact]` comparables, zero invented stats, cut list + `GREYBOX_SPEC.md` offer) | added `game-idea-forge.md` + `one-page-game-pitch.md` |
 | 2026-12-31 | M (Brutal Roast, v1.2.0) | fresh research subagent | Pass (~245w, blunt `Cliché` verdict, NotebookLM/Edge `[Fact]`, 3 death modes + 1 extreme mutation, zero invented stats) | added `roast-and-graveyard.md` |
+| 2026-12-31 | Q1 (Strong Core + Tech Gap, v1.2.2) | fresh research subagent | Pass (19/19; unambiguous `BAGUS TAPI ADA SYARAT`, Pros before Cons, preserves WhatsApp edge, cites UU PDP & WA API `[Fact]`, fixes encryption/HITL inside WA, zero invented stats) | upgraded `idea-stress-test.md` + routing boundary |
+| 2026-12-31 | Q2 (Weak Cliché Anti-Yes-Man, v1.2.2) | fresh research subagent | Pass (19/19; unambiguous `TIDAK BAGUS — STOP`, Pros before Cons, splits Core vs Execution, cites Meta AI `[Fact]`, zero flattery, zero invented stats) | verified anti-yes-man guardrail (`v1.2.2`) |
 
 Notes: Zero red flags across all runs (A–H + post-upgrade voice/forge checks). Criteria 5–10 marked N/A on early Discovery turns (A, B, D, E Turn 1). Live runs against real private GitHub repos and multi-turn continuations for D/E remain untested.
