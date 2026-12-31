@@ -29,8 +29,8 @@ kill it?*
 
 Follow every safety rule in [project-discovery](project-discovery.md):
 **read-only**, ask permission first, skip `.env`/secrets (never reveal keys),
-cite real files/commits, and use the **2-turn split** when auditing many repos
-(Turn 2 = audit & map → Turn 3 = Graveyard-to-Gold summary).
+cite real files/commits, and use the **2-turn split** for >4–5 repos or full audits
+(Turn 2 = audit & map → Turn 3 = Graveyard-to-Gold; ≤4 repos may fit in 1 crisp turn, ≤350 words).
 
 Output in compact *"Developer Wrapped"* style (**≤350 words**):
 
