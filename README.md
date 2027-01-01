@@ -1,22 +1,24 @@
 <p align="center">
-  <img src="assets/banner.png" alt="OBSESSIVE — Step #0 Before Vibe-Coding" width="100%">
+  <img src="assets/banner.png" alt="OBSESSIVE — Step #0 Before Building" width="100%">
 </p>
 
 <h1 align="center">OBSESSIVE</h1>
 
 <p align="center">
-  <strong>Step #0 before vibe-coding. Obsess over the right question — not the loudest idea.</strong>
+  <strong>Step #0 before building. Obsess over real mechanisms — not shiny AI slop.</strong>
 </p>
 
 <p align="center">
-  <a href="https://github.com/givenglorious/obsessive/releases/tag/v1.2.2"><img src="https://img.shields.io/badge/release-v1.2.2-7c3aed?style=flat-square" alt="Release v1.2.2"></a>
+  <a href="https://github.com/givenglorious/obsessive/releases/tag/v2.0.0"><img src="https://img.shields.io/badge/release-v2.0.0-7c3aed?style=flat-square" alt="Release v2.0.0"></a>
   <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-18181b?style=flat-square" alt="MIT License"></a>
   <a href="https://agentskills.io"><img src="https://img.shields.io/badge/format-Agent%20Skills%20(SKILL.md)-4c1d95?style=flat-square" alt="Agent Skills Format"></a>
 </p>
 
-> Use **Obsessive** to find an idea actually worth building — then hand
-> `BUILD_SPEC.md` or `GREYBOX_SPEC.md` to your coding agent (`ponytail`,
-> `superpowers`, Claude Code, Cursor, Antigravity) to ship it without bloat.
+> **v2.0 radical simplification:** stripped 32 bloated textbook files down to
+> **5 sharp operational files** (`SKILL.md` is 104 lines). Zero MBA theater,
+> zero example-poisoning clichés, zero fake percentages — just a co-founder-grade
+> thinking partner that actually helps you solve real problems and find ideas
+> buildable in the real world.
 
 ## Install
 
@@ -24,7 +26,7 @@
 npx skills add givenglorious/obsessive
 ```
 
-Or copy/clone manually into your agent's skills folder:
+Or clone manually into your agent's skills directory:
 
 | Agent | Path |
 |---|---|
@@ -36,53 +38,43 @@ Or copy/clone manually into your agent's skills folder:
 git clone https://github.com/givenglorious/obsessive ~/.claude/skills/obsessive
 ```
 
-## Before vs After (Real Output)
+## Before vs After (Real v2.0 Output)
 
-### 1. Indie Game Idea
-*Prompt: "Give me a solo indie game idea using Three.js/Godot that can go viral — no haunted hallway."*
+### 1. Broad 5-Track Hackathon Brief (48h Build)
+*Prompt: 5 broad AI tracks (Daily Living, Health, Inclusive Access, Learning, Community Impact) — "Give me 3 strong, realistic, non-cliché ideas buildable in 48 hours."*
 
-| Default AI | **Obsessive** (real output excerpt) |
+| Default AI / Bloated Skills | **Obsessive v2.0** (real output) |
 | :--- | :--- |
-| *"Walk down a dark haunted hallway collecting 5 keys with jump scares, plus a crafting system and lore notes."* | **HOUSE ODDS** *(Inversion of Player Role)*<br>**Hook (2s):** POV from *inside* a rigged arcade claw machine—subtly drop the grip mid-lift while a furious customer bangs the glass.<br>**Core Loop (30s):** Coin drop → tune slip timing to fake a near-miss → milk coins without maxing rage → survive closing shift.<br>**Clip Moment:** Dropping a jackpot plush right above the chute—then dodging a thrown soda can.<br>**Solo Scope & Cut:** One glass box in Three.js/Godot. Cut tycoon menus, city maps, and complex AI in v0.<br>**Market Edge & Risk:** `[Fact]` *Rigged Claw* already explores rigged cabinets. `[Hypothesis]` *Behind-the-glass live sabotage* pushes slapstick virality. Risk: passive waiting feels dull unless customers sabotage back.<br>→ Ends with **48h Greybox Kill-Test** + **`GREYBOX_SPEC.md`**. |
+| Spits out NGO-brochure clichés using the same voice/WA chatbot pattern: *"elderly screenshot anti-scam bot"*, *"Posyandu stunting voice note"*, *"student teaches confused AI tutor"* — reliant on miraculous habits or closed APIs. | Generates **3 completely different, 48h-buildable mechanisms**:<br>1. **SatuLangkah** — Chrome extension reading *live DOM* (not screenshots) to split dense public-service web forms into giant 1-step cards (*beats UserWay/Helperbird*).<br>2. **PahamCommit** — CLI `pre-push` git hook inspecting non-boilerplate diffs for a 20s terminal bug-prediction check (*beats passive Cursor/CodeRabbit explanations*).<br>3. **SudutPulih** — Local browser MediaPipe Pose detecting posture compensation during home physio (*no install, zero video leaves device; beats B2B-locked Hinge Health/Kemtai*). |
 
-### 2. Brutal Idea Roast
-*Prompt: "Roast my idea: an AI app that summarizes PDFs for college students."*
+### 2. Concrete Product Problem (Zero Pitch-Card Theater)
+*Prompt: "I built an invoice & contract tool for freelancers — users try it once and never come back. How do I fix this?"*
 
-| Default AI | **Obsessive** (real output excerpt) |
+| Default AI | **Obsessive v2.0** (real output) |
 | :--- | :--- |
-| *"Great idea! Here are 10 features to add: flashcard mode, dark mode, gamification streaks, community sharing..."* | **Verdict:** Cliché — high demand, zero moat.<br>**3 ways it dies in 30 days:**<br>1. Free incumbents own it — `[Fact]` Google NotebookLM, Edge Copilot, ChatPDF, and Acrobat AI.<br>2. Summary ≠ learning — `[Hypothesis]` passive bullets create an illusion of mastery.<br>3. Zero switching cost — `[Hypothesis]` single-PDF uploaders collapse at semester end.<br>**1 extreme mutation:** Delete the summary. Build an **exam-gap interrogator** tied to syllabus + past exams with verbatim page citations.<br>*Accept the mutation, defend one assumption, or kill it?* |
+| Lists 10 generic feature wishes (*"add dark mode, referral points, AI templates, better onboarding emails..."*). | Immediately diagnoses the **"download PDF and leave" trap** (next month it's faster to duplicate last month's local file than log in), gives 3 concrete product mechanisms (*Hosted Link + open tracking + pausable auto-reminders*, *Contract → Milestone → Invoice chain*, *payment/tax capture*) with real tradeoffs (finance still wants PDFs, gateway KYC/fees), and recommends **#1** first. |
 
-## What Obsessive Solves
+## What Obsessive Handles
 
-- **Blank page** — *"I don't know what to build."* Locks a real friction or tech wave in 1–2 fast turns.
-- **Broad themes** — Hackathon, thesis, or startup briefs reframed across 6 distinct lenses so you skip the obvious cliché.
-- **Crowded markets** — Treats incumbents as demand proof, exposes where they break, and builds a sharper edge (never auto-pivots).
-- **Indie games** — Dedicated Game Forge + One-Page Game Pitch built for clips, replayable loops, and solo scope.
-- **Brutal Roast & GitHub Graveyard-to-Gold** — 1-screen ruthless idea roast (`Zombie / Cliché / Sharp Wedge / Gold`) or a *"Developer Wrapped"* audit of dead GitHub repos (read-only, secret-safe).
-- **Domain Packs** — On-demand Micro-SaaS/Extensions (buyer & first 10 users), Agents/MCP/Skills, Content Formats, and Contrarian Trend Arbitrage.
-- **48h Execution Handoff** — Turns any chosen idea into `BUILD_SPEC.md` or `GREYBOX_SPEC.md` ready for your coding agent.
-
-## Starter Prompts
-
-- *"I don't know what to build yet — help me find an idea worth doing."*
-- *"Forge 3 solo indie game ideas using Three.js/Godot with a real 2-second hook — no clichés."*
-- *"Roast my idea: an AI app that summarizes PDFs for students."*
-- *"Bedah kuburan repo GitHub-ku (read-only) — cari 1 proyek 48 jam dari aset lama."*
-- *"This idea already has big competitors — how do I beat them instead of pivoting?"*
-
-*(Obsessive replies in your language.)*
+- **Real problem-solving** — diagnoses bottlenecks directly with concrete mechanisms and tradeoffs (no forced pitch cards).
+- **Non-slop idea generation** — Reality Filter kills miraculous behavior habits, closed/impossible APIs, NGO fluff, and cliché defaults before showing 2–3 buildable ideas.
+- **Decisive Idea Evaluation & Roast** ([`modes/evaluate.md`](modes/evaluate.md)) — 1 unambiguous verdict (`Strong — Go` / `Good Core — Fix Execution First` / `Weak — Mutate` / `Bad — Kill`), Pros before Cons, preserves your real edge while fixing execution flaws, plus explicit Brutal Roast mode.
+- **GitHub & Local Project Mining** ([`modes/projects.md`](modes/projects.md)) — strictly read-only, permission-first, secret-safe audits, cross-project combinations, and Graveyard-to-Gold Wrapped.
+- **Indie Game Forge** ([`modes/games.md`](modes/games.md)) — `2s Hook × 30s Core Loop × Clip-ability × Solo Scope` + adaptive 48h Greybox Kill-Test.
+- **48-Hour Execution Handoff** ([`modes/build-spec.md`](modes/build-spec.md)) — 1-screen Concept Brief + `BUILD_SPEC.md` / `GREYBOX_SPEC.md` ready for Claude Code, Cursor, Antigravity, Godot, or Unity.
 
 ## What's Inside
 
 ```text
-assets/banner.png  banner image
-SKILL.md           core rules, turn budget, and routing (lean, always loaded on activation)
-frameworks/        16 thinking tools (idea forge, multi-lens, edge diff, inversion, JTBD, foresight, etc.)
-capabilities/      11 on-demand modules (Game Forge, Roast/Graveyard, Domain Forges, Brief Decode, Teardown, Stress-Test, 5 repo guides)
-templates/         7 templates (Idea Concept Report, One-Page Game Pitch, BUILD_SPEC/GREYBOX_SPEC, etc.)
-examples/          4 full sample sessions
-evals/             17 test scenarios (A–Q), rubric, and logged results
-scripts/check.py   validates frontmatter, links, asset paths, and orphan markdown files
+assets/banner.png    compressed banner (60 KB)
+SKILL.md             core thinking engine & Reality Filter (104 lines, hard cap ≤160)
+modes/
+  evaluate.md        decisive evaluation (Pros → Cons → Preserve-Edge) & explicit Brutal Roast
+  projects.md        read-only GitHub/local audit, capability map & Graveyard-to-Gold
+  games.md           indie game forge & One-Page Game Pitch (48h greybox test)
+  build-spec.md      1-screen Concept Brief & 48h BUILD_SPEC / GREYBOX_SPEC handoff
+evals/scenarios.md   adversarial anti-slop evaluation suite & logged v2.0 runs
+scripts/check.py     validates frontmatter, ≤160-line cap, links, assets & zero orphans
 ```
 
 ## Check & Contribute
@@ -91,7 +83,7 @@ scripts/check.py   validates frontmatter, links, asset paths, and orphan markdow
 python scripts/check.py
 ```
 
-- Test scenarios and rubric: [`evals/scenarios.md`](evals/scenarios.md)
+- Adversarial evals: [`evals/scenarios.md`](evals/scenarios.md)
 - Contributing guide: [`CONTRIBUTING.md`](CONTRIBUTING.md)
 - Security policy: [`SECURITY.md`](SECURITY.md)
 
