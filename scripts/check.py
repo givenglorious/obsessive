@@ -1,4 +1,4 @@
-"""Self-check: SKILL.md frontmatter is valid and every relative .md link resolves."""
+"""Self-check: SKILL.md frontmatter/ceiling, relative links/assets, and orphan modes."""
 import re
 import sys
 from pathlib import Path
@@ -16,8 +16,8 @@ else:
         errors.append("SKILL.md: name must be 'obsessive'")
     if not re.search(r"^description:", fm.group(1), re.M):
         errors.append("SKILL.md: missing description")
-if len(skill.splitlines()) > 220:
-    errors.append("SKILL.md: over 220 lines — keep core instructions lean, move detail to reference files")
+if len(skill.splitlines()) > 160:
+    errors.append(f"SKILL.md: {len(skill.splitlines())} lines (over 160-line ceiling — keep core lean)")
 
 for md in ROOT.rglob("*.md"):
     text = md.read_text(encoding="utf-8")
@@ -32,12 +32,10 @@ for md in ROOT.rglob("*.md"):
         if not (md.parent / target).resolve().exists():
             errors.append(f"{md.relative_to(ROOT)}: broken asset src -> {target}")
 
-for d in ["frameworks", "capabilities", "templates", "examples"]:
-    if not any((ROOT / d).glob("*.md")):
-        errors.append(f"{d}/ is empty")
+if not any((ROOT / "modes").glob("*.md")):
+    errors.append("modes/ is empty")
 
-# Orphan check: every markdown file under frameworks/, capabilities/, templates/
-# must be reachable via relative .md links starting from SKILL.md.
+# Orphan check: every markdown file under modes/ must be reachable from SKILL.md.
 start = (ROOT / "SKILL.md").resolve()
 reachable = {start}
 queue = [start]
@@ -51,10 +49,9 @@ while queue:
             reachable.add(dest)
             queue.append(dest)
 
-for d in ["frameworks", "capabilities", "templates"]:
-    for md in sorted((ROOT / d).glob("*.md")):
-        if md.resolve() not in reachable:
-            errors.append(f"{md.relative_to(ROOT)}: orphan markdown file (not linked from SKILL.md graph)")
+for md in sorted((ROOT / "modes").glob("*.md")):
+    if md.resolve() not in reachable:
+        errors.append(f"{md.relative_to(ROOT)}: orphan markdown file (not linked from SKILL.md)")
 
 print("\n".join(errors) or "OK")
 sys.exit(1 if errors else 0)
