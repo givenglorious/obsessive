@@ -1,3 +1,9 @@
+> [!NOTE]
+> **Archived (2027-01-01):** This experiment is closed and read-only.
+> Honest takeaway: a prompt-only Markdown skill for general idea generation hits
+> a hard ceiling over a vanilla LLM — real ideas come from real user pain and
+> live data, not better prompt templates. Kept public as a reference.
+
 <p align="center">
   <img src="assets/banner.png" alt="OBSESSIVE — Step #0 Before Building" width="100%">
 </p>
